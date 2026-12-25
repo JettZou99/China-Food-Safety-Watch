@@ -1,0 +1,49 @@
+name: 数据纠错 / 补充信息
+description: 报告已收录事件中的错误、失效链接、重复事件，或补充后续处理与整改进展。
+title: "[纠错] "
+labels: ["data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢帮助改进数据质量。涉及个人隐私或需要私下沟通的问题，请按 SECURITY.md 中的方式联系维护者，不要在公开 Issue 中披露。
+  - type: input
+    id: event-id
+    attributes:
+      label: 事件 ID
+      description: 事件详情页显示的编号，例如 CFSW-2008-0001
+      placeholder: CFSW-2008-0001
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 问题类型
+      multiple: true
+      options:
+        - 事实错误
+        - 日期错误
+        - 地点错误
+        - 分类错误
+        - 核实状态 / 处理状态需更新
+        - 来源链接失效
+        - 重复事件
+        - 补充后续进展 / 整改信息
+        - 涉及合法权益（如企业或个人认为记录不准确）
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 问题说明
+      description: 哪个字段有误，应如何修改
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 依据来源
+      description: 支持修改的公开来源链接（官方通报优先）
+    validations:
+      required: true

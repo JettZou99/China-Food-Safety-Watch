@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "dataset": "official",
+  "lastUpdated": null,
+  "totalEvents": 0,
+  "years": [
+    {
+      "year": 2006,
+      "file": "events/2006.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2007,
+      "file": "events/2007.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2008,
+      "file": "events/2008.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2009,
+      "file": "events/2009.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2010,
+      "file": "events/2010.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2011,
+      "file": "events/2011.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2012,
+      "file": "events/2012.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2013,
+      "file": "events/2013.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2014,
+      "file": "events/2014.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2015,
+      "file": "events/2015.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2016,
+      "file": "events/2016.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2017,
+      "file": "events/2017.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2018,
+      "file": "events/2018.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2019,
+      "file": "events/2019.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2020,
+      "file": "events/2020.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2021,
+      "file": "events/2021.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2022,
+      "file": "events/2022.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2023,
+      "file": "events/2023.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2024,
+      "file": "events/2024.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2025,
+      "file": "events/2025.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2026,
+      "file": "events/2026.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    }
+  ]
+}

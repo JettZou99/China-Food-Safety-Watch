@@ -1,0 +1,47 @@
+# Pull Request 数据与构建校验。
+# 在仓库 Settings → Branches（或 Rulesets）中将 "Validate / data-and-build" 设为 main 分支的必需状态检查，
+# 即可在校验失败时禁止合并。自动校验不能替代人工核实。
+name: Validate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches-ignore: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  data-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 校验器自测
+        run: npm test
+
+      - name: 数据校验（JSON 格式 / Schema / ID / 日期 / URL / 坐标 / 枚举 / 来源 / 索引 / 疑似重复）
+        run: npm run validate:data
+
+      - name: 类型检查
+        run: npm run typecheck
+
+      - name: 构建
+        run: npm run build:only
+        env:
+          VITE_GITHUB_REPO: ${{ github.repository }}

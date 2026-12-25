@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "dataset": "demo",
+  "lastUpdated": "2026-12-25",
+  "totalEvents": 16,
+  "years": [
+    {
+      "year": 2019,
+      "file": "events/2019.json",
+      "count": 2,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "广东省": 1,
+        "河南省": 1
+      },
+      "categories": {
+        "catering": 1,
+        "edible_oil": 1
+      }
+    },
+    {
+      "year": 2020,
+      "file": "events/2020.json",
+      "count": 2,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "山东省": 1,
+        "浙江省": 1
+      },
+      "categories": {
+        "aquatic": 1,
+        "vegetables_fruits": 1
+      }
+    },
+    {
+      "year": 2021,
+      "file": "events/2021.json",
+      "count": 2,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "上海市": 1,
+        "四川省": 1
+      },
+      "categories": {
+        "meat": 1,
+        "snacks_bakery": 1
+      }
+    },
+    {
+      "year": 2022,
+      "file": "events/2022.json",
+      "count": 2,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "北京市": 1,
+        "湖北省": 1
+      },
+      "categories": {
+        "beverages": 1,
+        "infant_food": 1
+      }
+    },
+    {
+      "year": 2023,
+      "file": "events/2023.json",
+      "count": 2,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "云南省": 1,
+        "广东省": 1
+      },
+      "categories": {
+        "catering": 1,
+        "grain": 1
+      }
+    },
+    {
+      "year": 2024,
+      "file": "events/2024.json",
+      "count": 3,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "广东省": 1,
+        "广西壮族自治区": 1,
+        "江苏省": 1
+      },
+      "categories": {
+        "catering": 1,
+        "dairy": 1,
+        "meat": 1
+      }
+    },
+    {
+      "year": 2025,
+      "file": "events/2025.json",
+      "count": 3,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "湖南省": 1,
+        "福建省": 1,
+        "贵州省": 1
+      },
+      "categories": {
+        "alcohol": 1,
+        "condiments": 1,
+        "health_food": 1
+      }
+    }
+  ]
+}

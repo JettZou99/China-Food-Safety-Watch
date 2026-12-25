@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "year": 2023,
+  "events": [
+    {
+      "id": "DEMO-2023-0001",
+      "demo": true,
+      "title": "【DEMO】婚宴聚餐食物中毒示例事件",
+      "date": "2023-05-27",
+      "firstReportedDate": "2023-05-27",
+      "location": {
+        "province": "云南省",
+        "city": "昆明市",
+        "district": null,
+        "longitude": 102.712251,
+        "latitude": 25.040609,
+        "coordinateSystem": "GCJ02",
+        "precision": "point",
+        "note": "DEMO：坐标取自底图省会参考点，仅用于演示，不对应任何真实地点"
+      },
+      "category": "catering",
+      "eventTypes": [
+        "poisoning"
+      ],
+      "severity": "larger",
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "closed",
+      "summary": "这是一条用于开发测试的 DEMO 示例事件，内容完全虚构，不对应任何真实事件、企业或个人，不计入正式统计。",
+      "handling": {
+        "result": "DEMO：示例处理结果（虚构）。",
+        "rectification": "DEMO：示例整改进展（虚构）。"
+      },
+      "sources": [
+        {
+          "type": "official",
+          "title": "DEMO 示例官方通报 demo-2023-0001-1",
+          "publisher": "DEMO 示例监管部门",
+          "url": "https://example.com/demo/official/demo-2023-0001-1",
+          "publishedDate": "2023-05-27",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        },
+        {
+          "type": "news",
+          "title": "DEMO 示例新闻报道 demo-2023-0001-1",
+          "publisher": "DEMO 示例媒体",
+          "url": "https://example.com/demo/news/demo-2023-0001-1",
+          "publishedDate": "2023-05-27",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        },
+        {
+          "type": "news",
+          "title": "DEMO 示例新闻报道 demo-2023-0001-2",
+          "publisher": "DEMO 示例媒体",
+          "url": "https://example.com/demo/news/demo-2023-0001-2",
+          "publishedDate": "2023-05-27",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2023-05-27",
+          "type": "occurrence",
+          "description": "DEMO：事件发生（虚构）",
+          "sources": []
+        },
+        {
+          "date": "2023-05-27",
+          "type": "exposure",
+          "description": "DEMO：媒体首次报道（虚构）",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2023-05-27",
+          "type": "official_response",
+          "description": "DEMO：监管部门发布通报（虚构）",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2023-05-27",
+          "type": "penalty",
+          "description": "DEMO：作出行政处理（虚构）",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "DEMO-2023-0002",
+      "demo": true,
+      "title": "【DEMO】网传\"塑料大米\"示例谣言",
+      "date": "2023-10-11",
+      "firstReportedDate": "2023-10-11",
+      "location": {
+        "province": "广东省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "DEMO：虚构位置"
+      },
+      "category": "grain",
+      "eventTypes": [
+        "other"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "refuted",
+      "handlingStatus": "closed",
+      "summary": "这是一条用于开发测试的 DEMO 示例事件，内容完全虚构，不对应任何真实事件、企业或个人，不计入正式统计。",
+      "handling": {
+        "result": "DEMO：示例处理结果（虚构）。",
+        "rectification": "DEMO：示例整改进展（虚构）。"
+      },
+      "sources": [
+        {
+          "type": "official",
+          "title": "DEMO 示例官方通报 demo-2023-0002-1",
+          "publisher": "DEMO 示例监管部门",
+          "url": "https://example.com/demo/official/demo-2023-0002-1",
+          "publishedDate": "2023-10-11",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        },
+        {
+          "type": "news",
+          "title": "DEMO 示例新闻报道 demo-2023-0002-1",
+          "publisher": "DEMO 示例媒体",
+          "url": "https://example.com/demo/news/demo-2023-0002-1",
+          "publishedDate": "2023-10-11",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2023-10-11",
+          "type": "occurrence",
+          "description": "DEMO：事件发生（虚构）",
+          "sources": []
+        },
+        {
+          "date": "2023-10-11",
+          "type": "exposure",
+          "description": "DEMO：媒体首次报道（虚构）",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2023-10-11",
+          "type": "official_response",
+          "description": "DEMO：监管部门发布通报（虚构）",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2023-10-11",
+          "type": "penalty",
+          "description": "DEMO：作出行政处理（虚构）",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    }
+  ]
+}

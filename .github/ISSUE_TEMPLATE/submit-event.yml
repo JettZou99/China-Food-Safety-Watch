@@ -1,0 +1,147 @@
+name: 提交食品安全事件线索
+description: 提交一条有公开来源的食品安全事件线索。提交后仅作为“待核验线索”，经维护者核实后才会收录为正式事件。
+title: "[事件线索] "
+labels: ["event-submission", "needs-verification"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你的贡献！提交前请注意：
+        - **Issue 只是待核验线索，不会自动成为正式事件。** 维护者会核对来源后再决定是否收录。
+        - 请至少提供一个**可公开访问**的新闻报道或官方通报链接。没有来源的线索无法收录。
+        - 请用自己的话描述事件，**不要粘贴新闻全文**。
+        - 请勿填写个人隐私信息（身份证号、电话、住址等），也不要对未经证实的企业或个人作负面断言。
+        - 提交前可先 [搜索已有事件和 Issue](../issues?q=is%3Aissue)，避免重复。
+  - type: input
+    id: title
+    attributes:
+      label: 事件名称
+      description: 简明描述事件，例如“某市某学校食堂学生集体腹泻事件”
+      placeholder: 例如：某市某学校食堂学生集体腹泻事件
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: 事件发生日期
+      description: 事件**发生**的日期（不是报道日期）。格式 YYYY-MM-DD；不确定具体日期可只填 YYYY-MM 或 YYYY。
+      placeholder: 2024-05-01
+    validations:
+      required: true
+  - type: dropdown
+    id: province
+    attributes:
+      label: 发生省份
+      description: 事件实际发生地所在省级行政区（不是企业注册地）
+      options:
+        - 北京市
+        - 天津市
+        - 河北省
+        - 山西省
+        - 内蒙古自治区
+        - 辽宁省
+        - 吉林省
+        - 黑龙江省
+        - 上海市
+        - 江苏省
+        - 浙江省
+        - 安徽省
+        - 福建省
+        - 江西省
+        - 山东省
+        - 河南省
+        - 湖北省
+        - 湖南省
+        - 广东省
+        - 广西壮族自治区
+        - 海南省
+        - 重庆市
+        - 四川省
+        - 贵州省
+        - 云南省
+        - 西藏自治区
+        - 陕西省
+        - 甘肃省
+        - 青海省
+        - 宁夏回族自治区
+        - 新疆维吾尔自治区
+        - 台湾省
+        - 香港特别行政区
+        - 澳门特别行政区
+        - 不确定 / 跨多个省份
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: 发生城市
+      description: 地级市或区县，不确定可留空
+      placeholder: 例如：广州市 天河区
+    validations:
+      required: false
+  - type: dropdown
+    id: category
+    attributes:
+      label: 食品类别
+      options:
+        - 乳制品
+        - 婴幼儿食品
+        - 肉及肉制品
+        - 水产品
+        - 蛋及蛋制品
+        - 粮食及粮食制品
+        - 食用油脂
+        - 蔬菜水果
+        - 调味品
+        - 饮料
+        - 酒类
+        - 糕点及休闲食品
+        - 保健食品
+        - 餐饮服务
+        - 食品添加剂及原料
+        - 其他 / 不确定
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 事件描述
+      description: 用自己的话简要说明发生了什么、涉及什么食品、目前进展如何。请勿复制新闻全文。
+    validations:
+      required: true
+  - type: textarea
+    id: news-links
+    attributes:
+      label: 新闻来源链接
+      description: 每行一个链接，可附媒体名称和发布日期。
+      placeholder: |
+        https://... （媒体名称，发布日期）
+    validations:
+      required: false
+  - type: textarea
+    id: official-links
+    attributes:
+      label: 官方通报链接
+      description: 市场监管、卫健、公安、法院等机关发布的通报、处罚决定、判决书等。每行一个。
+      placeholder: |
+        https://... （发布机关，发布日期）
+    validations:
+      required: false
+  - type: textarea
+    id: other
+    attributes:
+      label: 其他资料
+      description: 存档链接、抽检公告、后续整改信息等补充材料。
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 提交确认
+      options:
+        - label: 我至少提供了一个可公开访问的新闻报道或官方通报链接
+          required: true
+        - label: 描述内容是我自己撰写的，没有粘贴新闻全文
+          required: true
+        - label: 我理解该 Issue 仅为待核验线索，是否收录由维护者核实后决定
+          required: true

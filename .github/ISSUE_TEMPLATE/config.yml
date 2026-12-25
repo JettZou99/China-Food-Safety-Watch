@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 数据规范（提交前请阅读）
+    url: https://github.com/JettZou99/China-Food-Safety-Watch/blob/main/docs/DATA_GUIDELINES.md
+    about: 事件收录标准、来源要求与字段说明
+  - name: 安全问题与隐私投诉
+    url: https://github.com/JettZou99/China-Food-Safety-Watch/blob/main/SECURITY.md
+    about: 请勿在公开 Issue 中披露安全漏洞或个人隐私信息

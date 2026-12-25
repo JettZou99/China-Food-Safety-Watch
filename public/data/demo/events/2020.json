@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "year": 2020,
+  "events": [
+    {
+      "id": "DEMO-2020-0001",
+      "demo": true,
+      "title": "【DEMO】冷冻水产品标签不实示例事件",
+      "date": "2020-06-18",
+      "firstReportedDate": "2020-06-18",
+      "location": {
+        "province": "浙江省",
+        "city": "杭州市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "DEMO：虚构位置"
+      },
+      "category": "aquatic",
+      "eventTypes": [
+        "false_labeling"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "media_reported",
+      "handlingStatus": "under_investigation",
+      "summary": "这是一条用于开发测试的 DEMO 示例事件，内容完全虚构，不对应任何真实事件、企业或个人，不计入正式统计。",
+      "handling": {
+        "result": "DEMO：示例处理结果（虚构）。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "DEMO 示例新闻报道 demo-2020-0001-1",
+          "publisher": "DEMO 示例媒体",
+          "url": "https://example.com/demo/news/demo-2020-0001-1",
+          "publishedDate": "2020-06-18",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        },
+        {
+          "type": "news",
+          "title": "DEMO 示例新闻报道 demo-2020-0001-2",
+          "publisher": "DEMO 示例媒体",
+          "url": "https://example.com/demo/news/demo-2020-0001-2",
+          "publishedDate": "2020-06-18",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2020-06-18",
+          "type": "occurrence",
+          "description": "DEMO：事件发生（虚构）",
+          "sources": []
+        },
+        {
+          "date": "2020-06-18",
+          "type": "exposure",
+          "description": "DEMO：媒体首次报道（虚构）",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "DEMO-2020-0002",
+      "demo": true,
+      "title": "【DEMO】农贸市场蔬菜农残超标示例事件",
+      "date": "2020-11-02",
+      "firstReportedDate": "2020-11-02",
+      "location": {
+        "province": "山东省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "DEMO：虚构位置"
+      },
+      "category": "vegetables_fruits",
+      "eventTypes": [
+        "agro_residue"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "rectifying",
+      "summary": "这是一条用于开发测试的 DEMO 示例事件，内容完全虚构，不对应任何真实事件、企业或个人，不计入正式统计。",
+      "handling": {
+        "result": "DEMO：示例处理结果（虚构）。",
+        "rectification": "DEMO：示例整改进展（虚构）。"
+      },
+      "sources": [
+        {
+          "type": "official",
+          "title": "DEMO 示例官方通报 demo-2020-0002-1",
+          "publisher": "DEMO 示例监管部门",
+          "url": "https://example.com/demo/official/demo-2020-0002-1",
+          "publishedDate": "2020-11-02",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        },
+        {
+          "type": "news",
+          "title": "DEMO 示例新闻报道 demo-2020-0002-1",
+          "publisher": "DEMO 示例媒体",
+          "url": "https://example.com/demo/news/demo-2020-0002-1",
+          "publishedDate": "2020-11-02",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2020-11-02",
+          "type": "occurrence",
+          "description": "DEMO：事件发生（虚构）",
+          "sources": []
+        },
+        {
+          "date": "2020-11-02",
+          "type": "exposure",
+          "description": "DEMO：媒体首次报道（虚构）",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2020-11-02",
+          "type": "official_response",
+          "description": "DEMO：监管部门发布通报（虚构）",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    }
+  ]
+}

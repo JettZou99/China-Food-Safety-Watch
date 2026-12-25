@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "year": 2024,
+  "events": [
+    {
+      "id": "DEMO-2024-0001",
+      "demo": true,
+      "title": "【DEMO】过期乳制品翻新销售示例事件",
+      "date": "2024-02-20",
+      "firstReportedDate": "2024-02-20",
+      "location": {
+        "province": "江苏省",
+        "city": "南京市",
+        "district": null,
+        "longitude": 118.767413,
+        "latitude": 32.041544,
+        "coordinateSystem": "GCJ02",
+        "precision": "point",
+        "note": "DEMO：坐标取自底图省会参考点，仅用于演示，不对应任何真实地点"
+      },
+      "category": "dairy",
+      "eventTypes": [
+        "spoiled_expired",
+        "counterfeit"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "penalized",
+      "summary": "这是一条用于开发测试的 DEMO 示例事件，内容完全虚构，不对应任何真实事件、企业或个人，不计入正式统计。",
+      "handling": {
+        "result": "DEMO：示例处理结果（虚构）。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "official",
+          "title": "DEMO 示例官方通报 demo-2024-0001-1",
+          "publisher": "DEMO 示例监管部门",
+          "url": "https://example.com/demo/official/demo-2024-0001-1",
+          "publishedDate": "2024-02-20",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        },
+        {
+          "type": "news",
+          "title": "DEMO 示例新闻报道 demo-2024-0001-1",
+          "publisher": "DEMO 示例媒体",
+          "url": "https://example.com/demo/news/demo-2024-0001-1",
+          "publishedDate": "2024-02-20",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        },
+        {
+          "type": "news",
+          "title": "DEMO 示例新闻报道 demo-2024-0001-2",
+          "publisher": "DEMO 示例媒体",
+          "url": "https://example.com/demo/news/demo-2024-0001-2",
+          "publishedDate": "2024-02-20",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-02-20",
+          "type": "occurrence",
+          "description": "DEMO：事件发生（虚构）",
+          "sources": []
+        },
+        {
+          "date": "2024-02-20",
+          "type": "exposure",
+          "description": "DEMO：媒体首次报道（虚构）",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2024-02-20",
+          "type": "official_response",
+          "description": "DEMO：监管部门发布通报（虚构）",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2024-02-20",
+          "type": "penalty",
+          "description": "DEMO：作出行政处理（虚构）",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "DEMO-2024-0002",
+      "demo": true,
+      "title": "【DEMO】外卖平台商户卫生问题示例事件",
+      "date": "2024-06-06",
+      "firstReportedDate": "2024-06-06",
+      "location": {
+        "province": "广东省",
+        "city": "深圳市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "DEMO：虚构位置"
+      },
+      "category": "catering",
+      "eventTypes": [
+        "hygiene",
+        "unlicensed"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "media_reported",
+      "handlingStatus": "rectifying",
+      "summary": "这是一条用于开发测试的 DEMO 示例事件，内容完全虚构，不对应任何真实事件、企业或个人，不计入正式统计。",
+      "handling": {
+        "result": "DEMO：示例处理结果（虚构）。",
+        "rectification": "DEMO：示例整改进展（虚构）。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "DEMO 示例新闻报道 demo-2024-0002-1",
+          "publisher": "DEMO 示例媒体",
+          "url": "https://example.com/demo/news/demo-2024-0002-1",
+          "publishedDate": "2024-06-06",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-06-06",
+          "type": "occurrence",
+          "description": "DEMO：事件发生（虚构）",
+          "sources": []
+        },
+        {
+          "date": "2024-06-06",
+          "type": "exposure",
+          "description": "DEMO：媒体首次报道（虚构）",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "DEMO-2024-0003",
+      "demo": true,
+      "title": "【DEMO】走私冻肉示例事件",
+      "date": "2024-09-14",
+      "firstReportedDate": "2024-09-14",
+      "location": {
+        "province": "广西壮族自治区",
+        "city": "南宁市",
+        "district": null,
+        "longitude": 108.320004,
+        "latitude": 22.82402,
+        "coordinateSystem": "GCJ02",
+        "precision": "point",
+        "note": "DEMO：坐标取自底图省会参考点，仅用于演示，不对应任何真实地点"
+      },
+      "category": "meat",
+      "eventTypes": [
+        "smuggling"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "judicial",
+      "summary": "这是一条用于开发测试的 DEMO 示例事件，内容完全虚构，不对应任何真实事件、企业或个人，不计入正式统计。",
+      "handling": {
+        "result": "DEMO：示例处理结果（虚构）。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "official",
+          "title": "DEMO 示例官方通报 demo-2024-0003-1",
+          "publisher": "DEMO 示例监管部门",
+          "url": "https://example.com/demo/official/demo-2024-0003-1",
+          "publishedDate": "2024-09-14",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        },
+        {
+          "type": "news",
+          "title": "DEMO 示例新闻报道 demo-2024-0003-1",
+          "publisher": "DEMO 示例媒体",
+          "url": "https://example.com/demo/news/demo-2024-0003-1",
+          "publishedDate": "2024-09-14",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        },
+        {
+          "type": "news",
+          "title": "DEMO 示例新闻报道 demo-2024-0003-2",
+          "publisher": "DEMO 示例媒体",
+          "url": "https://example.com/demo/news/demo-2024-0003-2",
+          "publishedDate": "2024-09-14",
+          "accessedDate": null,
+          "archiveUrl": null,
+          "note": "示例域名（RFC 2606 保留域名），非真实链接"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-09-14",
+          "type": "occurrence",
+          "description": "DEMO：事件发生（虚构）",
+          "sources": []
+        },
+        {
+          "date": "2024-09-14",
+          "type": "exposure",
+          "description": "DEMO：媒体首次报道（虚构）",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2024-09-14",
+          "type": "official_response",
+          "description": "DEMO：监管部门发布通报（虚构）",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    }
+  ]
+}

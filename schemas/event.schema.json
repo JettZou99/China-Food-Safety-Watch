@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://china-food-safety-watch.local/schemas/event.schema.json",
+  "title": "FoodSafetyEvent",
+  "description": "一条食品安全事件。一个事件可关联多篇新闻报道与多份官方通报；单篇报道不是独立事件。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "date",
+    "location",
+    "category",
+    "eventTypes",
+    "severity",
+    "verificationStatus",
+    "handlingStatus",
+    "summary",
+    "sources",
+    "timeline",
+    "lastUpdated"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "唯一编号：正式数据 CFSW-YYYY-NNNN；DEMO 数据 DEMO-YYYY-NNNN。YYYY 必须等于发生年份。",
+      "pattern": "^(CFSW|DEMO)-(\\d{4})-(\\d{4})$"
+    },
+    "demo": {
+      "type": "boolean",
+      "description": "DEMO 示例数据标记。DEMO 数据必须为 true，正式数据不得出现该字段或必须为 false。"
+    },
+    "title": { "type": "string", "minLength": 4, "maxLength": 80 },
+    "date": {
+      "type": "string",
+      "description": "事件发生日期（不是报道日期）。精度可为日 / 月 / 年：YYYY-MM-DD、YYYY-MM、YYYY。",
+      "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+    },
+    "firstReportedDate": {
+      "description": "首次公开报道日期，可为空。",
+      "oneOf": [
+        { "type": "null" },
+        { "type": "string", "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$" }
+      ]
+    },
+    "location": { "$ref": "#/$defs/location" },
+    "category": {
+      "type": "string",
+      "description": "食品类别 ID，必须在 public/data/categories.json 的 categories 中定义。",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "eventTypes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" }
+    },
+    "severity": {
+      "type": "string",
+      "description": "仅在官方有明确分级时填写对应级别，否则为 unknown。",
+      "enum": ["general", "larger", "major", "especially_major", "unknown"]
+    },
+    "verificationStatus": {
+      "type": "string",
+      "enum": ["officially_confirmed", "media_reported", "disputed", "refuted"]
+    },
+    "handlingStatus": {
+      "type": "string",
+      "enum": ["unknown", "under_investigation", "penalized", "judicial", "rectifying", "closed"]
+    },
+    "summary": {
+      "type": "string",
+      "description": "由贡献者自行撰写的简短摘要，不得复制新闻全文。",
+      "minLength": 10,
+      "maxLength": 800
+    },
+    "handling": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "result": { "type": ["string", "null"], "maxLength": 800, "description": "处理结果（以官方通报为准）" },
+        "rectification": { "type": ["string", "null"], "maxLength": 800, "description": "整改进展" }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/source" }
+    },
+    "timeline": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/timelineItem" }
+    },
+    "relatedEvents": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^(CFSW|DEMO)-\\d{4}-\\d{4}$" }
+    },
+    "notDuplicateOf": {
+      "type": "array",
+      "description": "经人工确认与之不是重复事件的事件 ID，用于消除疑似重复检测的误报。",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^(CFSW|DEMO)-\\d{4}-\\d{4}$" }
+    },
+    "lastUpdated": {
+      "type": "string",
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
+    }
+  },
+  "$defs": {
+    "dateLoose": {
+      "type": "string",
+      "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["province", "city", "district", "longitude", "latitude", "coordinateSystem", "precision"],
+      "properties": {
+        "province": { "type": "string", "description": "省级行政区全称，需在 regions.json 中定义" },
+        "city": { "type": ["string", "null"] },
+        "district": { "type": ["string", "null"] },
+        "longitude": { "type": ["number", "null"], "minimum": -180, "maximum": 180 },
+        "latitude": { "type": ["number", "null"], "minimum": -90, "maximum": 90 },
+        "coordinateSystem": {
+          "description": "坐标所用坐标系；没有坐标时为 null。",
+          "enum": ["WGS84", "GCJ02", "BD09", null]
+        },
+        "precision": {
+          "description": "位置精度。province / city 级别不得填写坐标。",
+          "enum": ["province", "city", "district", "point"]
+        },
+        "note": { "type": ["string", "null"], "maxLength": 200 }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "title", "publisher", "url"],
+      "properties": {
+        "type": {
+          "description": "official：政府/监管部门/司法机关官方通报；news：新闻报道；other：其他公开资料",
+          "enum": ["official", "news", "other"]
+        },
+        "title": { "type": "string", "minLength": 2, "maxLength": 200 },
+        "publisher": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+        "publishedDate": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/dateLoose" }] },
+        "accessedDate": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/dateLoose" }] },
+        "archiveUrl": {
+          "oneOf": [{ "type": "null" }, { "type": "string", "format": "uri", "pattern": "^https?://" }]
+        },
+        "note": { "type": ["string", "null"], "maxLength": 300 }
+      }
+    },
+    "timelineItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["date", "type", "description"],
+      "properties": {
+        "date": { "$ref": "#/$defs/dateLoose" },
+        "type": {
+          "enum": [
+            "occurrence",
+            "exposure",
+            "official_response",
+            "investigation",
+            "penalty",
+            "judicial",
+            "rectification",
+            "follow_up",
+            "other"
+          ]
+        },
+        "description": { "type": "string", "minLength": 2, "maxLength": 400 },
+        "sources": {
+          "type": "array",
+          "description": "引用 sources 数组的下标（从 0 开始）",
+          "uniqueItems": true,
+          "items": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

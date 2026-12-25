@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://china-food-safety-watch.local/schemas/year-file.schema.json",
+  "title": "YearEventFile",
+  "description": "按年份拆分的事件文件，例如 public/data/events/2008.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "year", "events"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "year": { "type": "integer", "minimum": 1949, "maximum": 2100 },
+    "events": {
+      "type": "array",
+      "items": { "$ref": "event.schema.json" }
+    }
+  }
+}

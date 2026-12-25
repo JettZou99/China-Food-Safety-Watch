@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://china-food-safety-watch.local/schemas/data-index.schema.json",
+  "title": "DataIndex",
+  "description": "数据索引，由 npm run build:index 根据事件文件自动生成，CI 会校验其与实际数据一致。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "dataset", "lastUpdated", "totalEvents", "years"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "dataset": { "enum": ["official", "demo"] },
+    "lastUpdated": {
+      "description": "全部事件 lastUpdated 的最大值；无事件时为 null",
+      "oneOf": [{ "type": "null" }, { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }]
+    },
+    "totalEvents": { "type": "integer", "minimum": 0 },
+    "years": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["year", "file", "count", "lastUpdated", "provinces", "categories"],
+        "properties": {
+          "year": { "type": "integer" },
+          "file": { "type": "string", "pattern": "^events/\\d{4}\\.json$" },
+          "count": { "type": "integer", "minimum": 0 },
+          "lastUpdated": {
+            "oneOf": [{ "type": "null" }, { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }]
+          },
+          "provinces": {
+            "type": "object",
+            "description": "该年度各省事件数",
+            "additionalProperties": { "type": "integer", "minimum": 0 }
+          },
+          "categories": {
+            "type": "object",
+            "description": "该年度各食品类别事件数",
+            "additionalProperties": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    }
+  }
+}

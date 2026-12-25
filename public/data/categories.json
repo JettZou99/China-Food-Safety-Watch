@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    { "id": "dairy", "name": "乳制品", "description": "液态乳、乳粉、奶酪等（婴幼儿配方乳粉归入婴幼儿食品）" },
+    { "id": "infant_food", "name": "婴幼儿食品", "description": "婴幼儿配方食品、辅助食品" },
+    { "id": "meat", "name": "肉及肉制品", "description": "畜禽肉、熟肉制品等" },
+    { "id": "aquatic", "name": "水产品", "description": "鱼虾蟹贝及其制品" },
+    { "id": "eggs", "name": "蛋及蛋制品", "description": "鲜蛋、蛋制品" },
+    { "id": "grain", "name": "粮食及粮食制品", "description": "大米、面粉、面制品、米制品等" },
+    { "id": "edible_oil", "name": "食用油脂", "description": "食用植物油、动物油脂等" },
+    { "id": "vegetables_fruits", "name": "蔬菜水果", "description": "新鲜及加工蔬菜、水果、食用菌" },
+    { "id": "condiments", "name": "调味品", "description": "酱油、醋、食盐、调味料等" },
+    { "id": "beverages", "name": "饮料", "description": "饮用水、软饮料、茶饮等" },
+    { "id": "alcohol", "name": "酒类", "description": "白酒、啤酒、葡萄酒等" },
+    { "id": "snacks_bakery", "name": "糕点及休闲食品", "description": "糕点、糖果、膨化食品等" },
+    { "id": "health_food", "name": "保健食品", "description": "保健食品、特殊医学用途配方食品" },
+    { "id": "catering", "name": "餐饮服务", "description": "餐馆、食堂、外卖等餐饮环节" },
+    { "id": "food_additives", "name": "食品添加剂及原料", "description": "食品添加剂、食品原料、食品相关产品" },
+    { "id": "other", "name": "其他", "description": "无法归入以上类别" }
+  ],
+  "eventTypes": [
+    { "id": "illegal_addition", "name": "非法添加", "description": "添加非食用物质" },
+    { "id": "additive_misuse", "name": "超范围/超限量使用添加剂" },
+    { "id": "microbial", "name": "微生物污染" },
+    { "id": "poisoning", "name": "食物中毒" },
+    { "id": "spoiled_expired", "name": "腐败变质/过期" },
+    { "id": "counterfeit", "name": "假冒伪劣/掺假" },
+    { "id": "agro_residue", "name": "农兽药残留" },
+    { "id": "heavy_metal", "name": "重金属及环境污染物" },
+    { "id": "false_labeling", "name": "虚假标识/宣传" },
+    { "id": "unlicensed", "name": "无证无照经营" },
+    { "id": "hygiene", "name": "卫生条件不达标" },
+    { "id": "smuggling", "name": "走私/来源不明" },
+    { "id": "other", "name": "其他" }
+  ]
+}

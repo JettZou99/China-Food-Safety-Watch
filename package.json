@@ -1,0 +1,36 @@
+{
+  "name": "china-food-safety-watch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "China Food Safety Watch（中国食品安全事件地图）—— 纯静态、社区共建的食品安全事件档案与地图可视化",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=16.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate:data && vue-tsc --noEmit && vite build",
+    "build:only": "vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit",
+    "validate:data": "node scripts/validate-data.mjs",
+    "build:index": "node scripts/build-index.mjs",
+    "new:event": "node scripts/new-event.mjs",
+    "test": "node scripts/test-validator.mjs"
+  },
+  "dependencies": {
+    "echarts": "^5.5.1",
+    "vue": "^3.4.38",
+    "vue-router": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "@vitejs/plugin-vue": "^4.6.2",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^2.1.1",
+    "typescript": "~5.4.5",
+    "vite": "^4.5.14",
+    "vue-tsc": "^1.8.27"
+  }
+}
