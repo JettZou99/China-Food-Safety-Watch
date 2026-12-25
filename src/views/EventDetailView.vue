@@ -134,6 +134,7 @@ function hostOf(s: EventSource) {
                         <span class="muted">{{ hostOf(s) }}</span>
                         <a v-if="s.archiveUrl" :href="s.archiveUrl" target="_blank" rel="noopener noreferrer nofollow">存档</a>
                         <span class="chip">{{ SOURCE_TYPE[s.type] }}</span>
+                        <span v-if="s.officialIssuer" class="chip relay" title="该报道转述了官方通报，官方原始链接待补充">转述官方通报：{{ s.officialIssuer }}</span>
                       </div>
                       <p v-if="s.note" class="muted src-note">{{ s.note }}</p>
                     </div>
@@ -373,6 +374,10 @@ function hostOf(s: EventSource) {
   font-size: 12px;
   color: var(--text-2);
   margin-top: 2px;
+}
+.chip.relay {
+  color: #4cc3a5;
+  border-color: #2c5a4f;
 }
 .src-note {
   margin: 4px 0 0;

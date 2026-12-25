@@ -85,7 +85,7 @@ schemas/                         JSON Schema
 
 | 值 | 含义 | 要求 |
 | --- | --- | --- |
-| `officially_confirmed` | 官方证实 | 至少一条 `type: "official"` 来源（CI 会强制检查） |
+| `officially_confirmed` | 官方证实 | 至少一条 `type: "official"` 来源，或注明 `officialIssuer` 的权威媒体转述报道（后者 CI 给出警告，需尽快补充官方原始链接） |
 | `media_reported` | 媒体报道 | 有可靠媒体报道，尚未见官方通报 |
 | `disputed` | 存在争议 | 各方说法不一，或关键事实存疑；摘要中说明争议点 |
 | `refuted` | 已辟谣 | 官方或权威机构已澄清为不实信息；建议附官方辟谣来源 |
@@ -99,6 +99,7 @@ schemas/                         JSON Schema
 - `type`：`official`（政府、监管部门、司法机关的通报、处罚决定、裁判文书等）、`news`（新闻报道）、`other`（其他公开资料）；
 - `title`、`publisher`、`url`（http/https 原始网页链接）；
 - 可选：`publishedDate`（发布日期）、`accessedDate`（访问日期）、`archiveUrl`（如 Wayback Machine 存档）、`note`。
+- 可选：`officialIssuer`（仅限 `news`）：权威媒体报道中**明确转述**的官方通报发布机构，如“国务院食品安全委员会办公室”。暂时找不到官方原始链接时，带 `officialIssuer` 的报道可作为“官方证实”的间接依据，CI 会给出警告，提醒补充官方原始链接。补充后应新增一条 `type: "official"` 来源。
 
 要求：
 

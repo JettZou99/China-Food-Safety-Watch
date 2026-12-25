@@ -302,8 +302,15 @@ export function validateAll(opts = {}) {
         if (seenUrls.has(n)) E(`[8 来源] sources[${i}] 与前面的来源链接重复`)
         seenUrls.add(n)
       })
+      sources.forEach((s, i) => {
+        if (s?.officialIssuer && s.type !== 'news') E(`[8 来源] sources[${i}].officialIssuer 只能用于 type 为 news 的来源`)
+      })
       if (e.verificationStatus === 'officially_confirmed' && !sources.some((s) => s?.type === 'official')) {
-        E('[8 来源] 核实状态为 "官方证实" 时，必须至少包含一条 type 为 official 的官方来源')
+        if (sources.some((s) => s?.type === 'news' && s.officialIssuer)) {
+          W('核实状态为 "官方证实"，目前仅有转述官方通报的新闻报道，建议补充官方原始发布链接')
+        } else {
+          E('[8 来源] 核实状态为 "官方证实" 时，必须至少包含一条官方来源（type: official），或注明 officialIssuer 的权威媒体转述报道')
+        }
       }
       if (e.verificationStatus === 'refuted' && !sources.some((s) => s?.type === 'official')) {
         W('核实状态为 "已辟谣"，建议附上官方辟谣来源')

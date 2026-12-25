@@ -150,6 +150,11 @@
         "archiveUrl": {
           "oneOf": [{ "type": "null" }, { "type": "string", "format": "uri", "pattern": "^https?://" }]
         },
+        "officialIssuer": {
+          "type": ["string", "null"],
+          "maxLength": 100,
+          "description": "仅用于 news 类型：该报道明确转述的官方通报发布机构（如“国务院食安办”）。可作为官方证实的间接依据，但仍建议补充官方原始链接。"
+        },
         "note": { "type": ["string", "null"], "maxLength": 300 }
       }
     },

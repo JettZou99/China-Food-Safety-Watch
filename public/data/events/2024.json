@@ -1,5 +1,273 @@
 {
   "schemaVersion": 1,
   "year": 2024,
-  "events": []
+  "events": [
+    {
+      "id": "CFSW-2024-0001",
+      "title": "安徽阜阳“槽头肉”制作预制菜事件",
+      "date": "2024-03",
+      "firstReportedDate": "2024-03-15",
+      "location": {
+        "province": "安徽省",
+        "city": "阜阳市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": null
+      },
+      "category": "meat",
+      "eventTypes": [
+        "other",
+        "hygiene"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "media_reported",
+      "handlingStatus": "under_investigation",
+      "summary": "2024年3月15日央视“3·15”晚会曝光，安徽阜阳有企业用含淋巴结等组织、按规定应当去除的猪颈部“槽头肉”制作梅菜扣肉等预制菜，生产现场存在冻肉露天堆放等问题。阜阳市市场监管局当晚成立联合调查组，查封涉事企业及其成品、半成品和原料，警方传唤企业法定代表人接受调查。",
+      "handling": {
+        "result": "涉事企业被查封，相关产品和原料被封存，企业法定代表人被警方传唤调查。国务院食安委等部门部署开展全国肉类产品违法犯罪专项整治。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Fuyang police punish companies involved in food preparation malpractice",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/202403/16/WS65f5050da31082fc043bcfc5.html",
+          "publishedDate": "2024-03-16",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": null,
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "Breaches of rights face probes",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/202403/19/WS65f8fc4fa31082fc043bd7c3.html",
+          "publishedDate": "2024-03-19",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "阜阳市市场监督管理局；国家市场监督管理总局",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-03-15",
+          "type": "exposure",
+          "description": "央视“3·15”晚会曝光“槽头肉”制作预制菜问题",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2024-03-15",
+          "type": "investigation",
+          "description": "阜阳市成立联合调查组，查封涉事企业及产品原料",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2024-03",
+          "type": "follow_up",
+          "description": "多部门部署全国肉类产品违法犯罪专项整治",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "CFSW-2024-0002",
+      "title": "罐车混运食用油事件",
+      "date": "2024",
+      "firstReportedDate": "2024-07",
+      "location": {
+        "province": "河北省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "涉事罐车登记地为河北省邢台市；联合调查组在河北、天津、内蒙古、陕西开展调查"
+      },
+      "category": "edible_oil",
+      "eventTypes": [
+        "other"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "penalized",
+      "summary": "2024年7月，《新京报》报道部分罐车在运输煤制油等化工液体后不经清洗即装运食用油等食品液体。国务院食安办随即组织公安、交通运输、市场监管等部门成立联合调查组。8月25日发布的调查报告认定了相关违法事实，查明了涉事食用油流向，并明确了企业和个人的责任，称全国排查暂未发现其他类似问题。",
+      "handling": {
+        "result": "公安机关对两名涉事司机立案侦查；罐车车主等五人接受调查，涉嫌犯罪的移送公安机关；另三人被处以行政拘留十日；七家企业被处以罚款、没收违法所得等行政处罚；罐车登记地河北邢台的纪检监察机关介入调查公职人员失职失责问题。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Mixed use of fuel, food tankers sparks debate",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/202407/10/WS668df5c9a31095c51c50d5b1.html",
+          "publishedDate": "2024-07-10",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": null,
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "China to probe into improper use of tanker trucks in edible oil transportation",
+          "publisher": "Xinhua（新华社英文）",
+          "url": "https://english.news.cn/20240709/2479aaf134a042bcb8eb14370df84b03/c.html",
+          "publishedDate": "2024-07-09",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国务院食品安全委员会办公室",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "Investigation report released on illegal use of tanker trucks for transportation of edible oil",
+          "publisher": "Xinhua（新华社英文）",
+          "url": "https://english.news.cn/20240825/f28c230c1aae4b06a8eb292661dfad55/c.html",
+          "publishedDate": "2024-08-25",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国务院食品安全委员会办公室",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-07",
+          "type": "exposure",
+          "description": "《新京报》报道罐车混运化工液体与食用油问题",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2024-07-09",
+          "type": "investigation",
+          "description": "国务院食安办组织成立联合调查组",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2024-08-25",
+          "type": "official_response",
+          "description": "国务院食安办公布调查处置情况",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "date": "2024-08-25",
+          "type": "penalty",
+          "description": "七家企业被行政处罚，两名司机被刑事立案",
+          "sources": [
+            2
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "CFSW-2024-0003",
+      "title": "甘肃天水幼儿园幼儿血铅异常事件",
+      "date": "2024-05",
+      "firstReportedDate": "2025-07",
+      "location": {
+        "province": "甘肃省",
+        "city": "天水市",
+        "district": "麦积区",
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "district",
+        "note": "一所民办幼儿园；含铅食品自2024年5月起按月供应，2025年7月被发现"
+      },
+      "category": "catering",
+      "eventTypes": [
+        "illegal_addition",
+        "heavy_metal",
+        "poisoning"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "judicial",
+      "summary": "甘肃天水市麦积区一所幼儿园的厨房人员按园方指示，在面粉中加入标明“不可食用”的含铅彩绘颜料制作玉米卷、红枣发糕，自2024年5月起按月供应给幼儿和教职工，目的是让食物看起来更鲜艳以利于招生宣传。经检测，食品样品铅含量严重超标。该园251名受检幼儿中247名血铅异常，另有28名教职工血铅异常。",
+      "handling": {
+        "result": "2025年7月，甘肃省调查报告公布，6名涉案人员被逮捕，省纪检监察机关对包括省卫健委主任、天水市领导在内的10名公职人员开展调查。2026年10月16日，兰州市中级人民法院以生产、销售有毒、有害食品罪一审判处6人刑罚：幼儿园负责人被判处无期徒刑，执行园长被判处有期徒刑15年，4名厨房人员被判处6至8年有期徒刑。",
+        "rectification": "甘肃省政府承诺为受影响幼儿提供免费医疗救治。据2025年7月20日的通报，247名血铅异常幼儿均已接受住院或居家营养干预，经治疗血铅水平平均下降40.21%。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Kindergarten staff arrested after 247 children poisoned with lead in NW China",
+          "publisher": "Xinhua（新华社英文）",
+          "url": "https://english.news.cn/20250720/fa5fa32dff1a49fd958cb1dceb42a2d0/c.html",
+          "publishedDate": "2025-07-20",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "甘肃省调查组",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "Kindergarten head sentenced to life imprisonment over lead poisoning of 247 children in NW China",
+          "publisher": "Xinhua（新华社英文）",
+          "url": "https://english.news.cn/20261017/7017641aafe34e7697acfc1774f99ea8/c.html",
+          "publishedDate": "2026-10-16",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "兰州市中级人民法院",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-05",
+          "type": "occurrence",
+          "description": "幼儿园开始按月向幼儿和教职工供应添加含铅颜料的糕点",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2025-07",
+          "type": "exposure",
+          "description": "幼儿血铅异常问题被发现并公开",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2025-07-20",
+          "type": "official_response",
+          "description": "甘肃省公布调查报告，6人被逮捕，10名公职人员被调查",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2026-10-16",
+          "type": "judicial",
+          "description": "兰州市中级人民法院一审判决，幼儿园负责人被判无期徒刑",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    }
+  ]
 }

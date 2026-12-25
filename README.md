@@ -1,5 +1,9 @@
 # China Food Safety Watch · 中国食品安全事件地图
 
+[![Deploy to GitHub Pages](https://github.com/JettZou99/China-Food-Safety-Watch/actions/workflows/deploy.yml/badge.svg)](https://github.com/JettZou99/China-Food-Safety-Watch/actions/workflows/deploy.yml)
+
+**🌐 在线访问：<https://jettzou99.github.io/China-Food-Safety-Watch/>**
+
 以地图方式记录中国近 20 年来公开报道的食品安全事件，把每个事件的发生经过、媒体报道、官方调查、行政处理和整改进展归档在一起，促进公众知情和食品安全监督。
 
 - **零后端**：纯静态网站，部署在 GitHub Pages，不需要服务器、数据库或登录。
@@ -7,7 +11,7 @@
 - **GitHub 驱动、社区共建**：普通用户通过 Issue 表单提交线索；数据贡献者通过 Pull Request 修改 JSON；GitHub Actions 自动校验。
 - **可核验**：每条事件标注核实状态，附原始报道与官方通报链接，不复制新闻全文，不编造信息。
 
-> 当前状态：正式数据库尚未收录事件（`public/data/events/*.json` 均为空），网站会如实显示空状态。可在页面右上角切换到 **DEMO 示例数据**（或访问 `?dataset=demo`）查看功能演示。DEMO 数据为虚构内容，单独存放于 `public/data/demo/`，不会混入正式统计。
+> 当前状态：正式数据库已收录第一批 10 条 2022–2026 年事件，来源均已人工打开核对；其中部分“官方证实”事件目前引用的是权威媒体对官方通报的转述（`officialIssuer`），欢迎补充官方原始链接。可在页面右上角切换到 **DEMO 示例数据**（或访问 `?dataset=demo`）查看功能演示。DEMO 数据为虚构内容，单独存放于 `public/data/demo/`，不会混入正式统计。
 
 ## 功能
 

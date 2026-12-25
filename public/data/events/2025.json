@@ -1,5 +1,85 @@
 {
   "schemaVersion": 1,
   "year": 2025,
-  "events": []
+  "events": [
+    {
+      "id": "CFSW-2025-0001",
+      "title": "江苏盐城虾仁过量使用保水剂事件",
+      "date": "2025-03",
+      "firstReportedDate": "2025-03-15",
+      "location": {
+        "province": "江苏省",
+        "city": "盐城市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": null
+      },
+      "category": "aquatic",
+      "eventTypes": [
+        "additive_misuse"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "under_investigation",
+      "summary": "2025年3月15日央视“3·15”晚会曝光虾仁加工中过量使用磷酸盐类保水剂的问题。江苏盐城有关部门查实多家水产加工企业过量使用此类保水剂，这一违法做法可使虾仁增重最多约20%。国家市场监管总局表示，多地市场监管部门已连夜行动，将对虾仁加工等违法行为从严处罚，调查结果将向社会公开。",
+      "handling": {
+        "result": null,
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Regulators cracking down on violators of consumer rights",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://global.chinadaily.com.cn/a/202503/17/WS67d76304a310c240449db0e7.html",
+          "publishedDate": "2025-03-17",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "江苏省盐城市有关部门；国家市场监督管理总局",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "Market regulators, law enforcement take swift action against businesses violating consumer rights after 3.15 gala",
+          "publisher": "Global Times（环球时报英文版）",
+          "url": "https://www.globaltimes.cn/page/202503/1330204.shtml",
+          "publishedDate": "2025-03",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": null,
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-03-15",
+          "type": "exposure",
+          "description": "央视“3·15”晚会曝光虾仁过量使用保水剂问题",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2025-03-15",
+          "type": "official_response",
+          "description": "国家市场监管总局称各地连夜行动并将公开调查结果",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2025-03",
+          "type": "investigation",
+          "description": "盐城有关部门查实多家企业过量使用磷酸盐类保水剂",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    }
+  ]
 }

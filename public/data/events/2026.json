@@ -1,5 +1,240 @@
 {
   "schemaVersion": 1,
   "year": 2026,
-  "events": []
+  "events": [
+    {
+      "id": "CFSW-2026-0001",
+      "title": "河北康保白菜收购环节使用甲醛溶液保鲜事件",
+      "date": "2026-08",
+      "firstReportedDate": "2026-08",
+      "location": {
+        "province": "河北省",
+        "city": "张家口市",
+        "district": "康保县",
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "district",
+        "note": "康保县屯垦镇；部分白菜据报道运往江苏宿迁、安徽合肥"
+      },
+      "category": "vegetables_fruits",
+      "eventTypes": [
+        "illegal_addition"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "under_investigation",
+      "summary": "2026年8月，网上流传的视频显示，河北张家口康保县屯垦镇的部分农产品收购商在大白菜装车运输前将其蘸取甲醛溶液保鲜。康保县政府于8月22日晚确认视频内容属实，认定该行为违法。8月23日，国务院食安办、农业农村部、市场监管总局指导当地调查处置，并组织各地开展白菜等易腐蔬菜专项抽检和市场排查。",
+      "handling": {
+        "result": "公安机关已对涉事人员和车辆依法采取措施；康保县对蔬菜生产、收购、运输等环节开展全县排查，并追查涉事白菜流向。据北京市丰台区通报，截至8月22日晚涉事白菜未进入北京新发地市场。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China probes distribution of tainted cabbage",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/202608/24/WS6a8b8bd545ce1d0de951f116.html",
+          "publishedDate": "2026-08-24",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "康保县人民政府；国务院食安办、农业农村部、市场监管总局",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-08",
+          "type": "exposure",
+          "description": "网络视频曝光白菜装车前蘸取甲醛溶液",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2026-08-22",
+          "type": "official_response",
+          "description": "康保县政府确认视频内容属实，公安机关采取措施",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2026-08-23",
+          "type": "investigation",
+          "description": "国务院食安办等三部门部署全国易腐蔬菜专项抽检排查",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "CFSW-2026-0002",
+      "title": "甘肃榆中生菜收购环节违规使用食品添加剂事件",
+      "date": "2026",
+      "firstReportedDate": "2026-09",
+      "location": {
+        "province": "甘肃省",
+        "city": "兰州市",
+        "district": "榆中县",
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "district",
+        "note": null
+      },
+      "category": "vegetables_fruits",
+      "eventTypes": [
+        "additive_misuse"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "under_investigation",
+      "summary": "有网络报道称甘肃榆中县收购的生菜被人为染色。当地农业和市场监管部门随后检查了全县53家蔬菜收购和储存企业，于2026年9月5日通报发现6家企业在生菜收购环节违规使用食品添加剂，使蔬菜看起来更新鲜，6家企业已被立案调查。",
+      "handling": {
+        "result": "6家企业被立案调查。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Agricultural experts urge stronger oversight to ensure food safety",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/202609/09/WS6aa0b312e4b06d4aa055d09d.html",
+          "publishedDate": "2026-09-09",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "榆中县有关部门",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-09",
+          "type": "exposure",
+          "description": "网络报道称当地收购的生菜被人为染色",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2026-09-05",
+          "type": "official_response",
+          "description": "当地通报检查53家企业，6家违规使用食品添加剂被立案调查",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "CFSW-2026-0003",
+      "title": "黑龙江哈尔滨屠宰销售濒死猪事件",
+      "date": "2026",
+      "firstReportedDate": "2026-12-11",
+      "location": {
+        "province": "黑龙江省",
+        "city": "哈尔滨市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "据报道相关肉品销往哈尔滨本地及吉林、山东等省"
+      },
+      "category": "meat",
+      "eventTypes": [
+        "other"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "media_reported",
+      "handlingStatus": "under_investigation",
+      "summary": "2026年12月11日，澎湃新闻发布调查报道称，哈尔滨郊区有生猪经纪人低价收购病死、濒死猪，加挂假耳标逃避检疫后送入定点屠宰场，猪肉及副产品在本地销售并运往吉林、山东等省。哈尔滨市成立联合调查组，控制相关企业负责人并查封涉事场所。国务院食安办对该案挂牌督办。",
+      "handling": {
+        "result": "截至2026年12月下旬，公安机关已对60人采取刑事强制措施，检察机关批准逮捕其中15人。国务院食安办、公安部、农业农村部、市场监管总局联合约谈哈尔滨市政府主要负责人。案件仍在调查中。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Authorities investigating the selling of sick pigs for meat in Harbin",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://global.chinadaily.com.cn/a/202612/12/WS6b1cffc1e4b03ebf851a1d2d.html",
+          "publishedDate": "2026-12-12",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "哈尔滨市联合调查组",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "Authorities launch probe into alleged sale of unsafe pork",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/202612/17/WS6b23fbfae4b03ebf851a2f43.html",
+          "publishedDate": "2026-12-17",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国务院食品安全委员会办公室",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "60 face criminal action in Harbin sick pig scandal",
+          "publisher": "ECNS（中国新闻网英文）",
+          "url": "https://www.ecns.cn/china/regional/2026-12-21/detail-ihfnzsym3218184.shtml",
+          "publishedDate": "2026-12-21",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国家市场监督管理总局",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-11",
+          "type": "exposure",
+          "description": "澎湃新闻发布调查报道",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2026-12-12",
+          "type": "investigation",
+          "description": "哈尔滨市联合调查组控制相关人员、查封涉事场所",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "type": "official_response",
+          "description": "国务院食安办挂牌督办，农业农村部、市场监管总局派出联合工作组",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "type": "official_response",
+          "description": "四部门联合约谈哈尔滨市政府主要负责人",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "date": "2026-12",
+          "type": "judicial",
+          "description": "60人被采取刑事强制措施，15人被批准逮捕",
+          "sources": [
+            2
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    }
+  ]
 }

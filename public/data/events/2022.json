@@ -1,5 +1,96 @@
 {
   "schemaVersion": 1,
   "year": 2022,
-  "events": []
+  "events": [
+    {
+      "id": "CFSW-2022-0001",
+      "title": "湖南“土坑酸菜”加工卫生问题事件",
+      "date": "2022",
+      "firstReportedDate": "2022-03-15",
+      "location": {
+        "province": "湖南省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "涉事企业位于湖南省；国家市场监管总局同时要求河南省市场监管部门调查相关酸菜问题"
+      },
+      "category": "vegetables_fruits",
+      "eventTypes": [
+        "hygiene"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "media_reported",
+      "handlingStatus": "under_investigation",
+      "summary": "2022年3月15日央视“3·15”晚会曝光湖南一家酸菜加工企业的酸菜加工环境卫生问题，画面显示工人穿拖鞋或赤脚踩踏酸菜、在加工现场吸烟。国家市场监管总局随后要求湖南、河南两省市场监管部门彻查并严惩相关违法行为。一家方便面企业承认采购过涉事酸菜，暂停合作并下架相关产品。",
+      "handling": {
+        "result": null,
+        "rectification": "据报道，一家方便面企业于2022年3月底恢复销售相关产品，当地市场监管部门出具了相关质量报告。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China's consumer rights gala exposes problems of internet security and food safety",
+          "publisher": "Global Times（环球时报英文版）",
+          "url": "https://www.globaltimes.cn/page/202203/1254982.shtml",
+          "publishedDate": "2022-03",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": null,
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "Regulator highlights food safety",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/202203/17/WS6232a1dda310fd2b29e517e0.html",
+          "publishedDate": "2022-03-17",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国家市场监督管理总局",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "Pickled cabbage flavored instant noodle linked to food safety issue back on sale following regulator report",
+          "publisher": "Global Times（环球时报英文版）",
+          "url": "https://www.globaltimes.cn/page/202204/1259188.shtml",
+          "publishedDate": "2022-04",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": null,
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2022-03-15",
+          "type": "exposure",
+          "description": "央视“3·15”晚会曝光酸菜加工卫生问题",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2022-03-16",
+          "type": "official_response",
+          "description": "国家市场监管总局要求湖南、河南市场监管部门彻查严惩",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2022-03",
+          "type": "follow_up",
+          "description": "相关方便面产品在部分地区恢复销售",
+          "sources": [
+            2
+          ]
+        }
+      ],
+      "lastUpdated": "2026-12-25"
+    }
+  ]
 }

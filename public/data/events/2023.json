@@ -1,5 +1,178 @@
 {
   "schemaVersion": 1,
   "year": 2023,
-  "events": []
+  "events": [
+    {
+      "id": "CFSW-2023-0001",
+      "title": "江西南昌高校食堂“鼠头鸭脖”事件",
+      "date": "2023-06-01",
+      "firstReportedDate": "2023-06-01",
+      "location": {
+        "province": "江西省",
+        "city": "南昌市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "江西工业职业技术学院食堂"
+      },
+      "category": "catering",
+      "eventTypes": [
+        "hygiene"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "penalized",
+      "summary": "2023年6月1日，南昌一所高职院校学生在网上发布视频，称在食堂饭菜中吃出疑似鼠头的异物。学校和当地市场监管部门最初认定该异物为鸭脖。江西省组成联合调查组复核后，于6月17日推翻原结论，认定异物为啮齿类动物头部，并认定当地市场监管部门和学校未认真调查、得出错误结论。",
+      "handling": {
+        "result": "涉事食堂的食品经营许可证被吊销，经营公司及其法定代表人被依法顶格处罚；省调查组表示将依法严肃追究学校和当地市场监管部门相关责任人责任。2023年10月，国务院食安办就校园食品安全问题约谈南昌市政府负责人。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Investigation confirms rat's head in canteen",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/202306/17/WS648d8dd0a31033ad3f7bcd06.html",
+          "publishedDate": "2023-06-17",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "江西省联合调查组（经江西省政府新闻办发布）",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "City officials summoned by food safety office over campus canteen concerns",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/202310/23/WS65364c9fa31090682a5ea350.html",
+          "publishedDate": "2023-10-23",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国务院食品安全委员会办公室",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2023-06-01",
+          "type": "exposure",
+          "description": "学生在社交媒体发布视频，称饭菜中有疑似鼠头异物",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2023-06-03",
+          "type": "official_response",
+          "description": "学校发布声明称异物为鸭脖，当地市场监管部门持相同结论",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2023-06-10",
+          "type": "investigation",
+          "description": "江西省成立由教育、公安、市场监管等部门组成的联合调查组",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2023-06-17",
+          "type": "official_response",
+          "description": "省联合调查组认定异物为啮齿类动物头部，推翻原结论",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2023-06-17",
+          "type": "penalty",
+          "description": "吊销食堂食品经营许可证，对经营公司及法定代表人顶格处罚",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2023-10-23",
+          "type": "follow_up",
+          "description": "国务院食安办约谈南昌、唐山两市政府负责人",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "CFSW-2023-0002"
+      ],
+      "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "CFSW-2023-0002",
+      "title": "河北唐山高校食堂饭菜疑似异物事件",
+      "date": "2023-10",
+      "firstReportedDate": "2023-10",
+      "location": {
+        "province": "河北省",
+        "city": "唐山市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "华北理工大学唐山校区学生食堂"
+      },
+      "category": "catering",
+      "eventTypes": [
+        "hygiene"
+      ],
+      "severity": "unknown",
+      "verificationStatus": "media_reported",
+      "handlingStatus": "rectifying",
+      "summary": "2023年10月，有学生反映在河北唐山一所高校的食堂饭菜中发现疑似鼠头的不明异物。学校于10月10日宣布终止与负责该食堂的餐饮公司的合同。异物性质未见官方认定结论。国务院食安办认为该事件与南昌高校食堂事件暴露出校方食品安全意识淡薄、责任严重缺失等问题。",
+      "handling": {
+        "result": "学校终止与食堂餐饮公司的合同。2023年10月23日，国务院食安办约谈唐山市政府负责人，表示将开展现场检查并督促整改。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "City officials summoned by food safety office over campus canteen concerns",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/202310/23/WS65364c9fa31090682a5ea350.html",
+          "publishedDate": "2023-10-23",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国务院食品安全委员会办公室",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2023-10-10",
+          "type": "follow_up",
+          "description": "学校宣布终止与食堂餐饮公司的合同",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2023-10-23",
+          "type": "official_response",
+          "description": "国务院食安办约谈唐山、南昌两市政府负责人",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "CFSW-2023-0001"
+      ],
+      "notDuplicateOf": [
+        "CFSW-2023-0001"
+      ],
+      "lastUpdated": "2026-12-25"
+    }
+  ]
 }

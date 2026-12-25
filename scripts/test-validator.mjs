@@ -141,6 +141,15 @@ test('8 缺少来源 / 官方证实缺少官方来源', () => {
   assert.ok(has(res2, /\[8 来源\].*官方/))
 })
 
+test('8 官方证实：转述官方通报的报道仅产生警告', () => {
+  const src = { type: 'news', title: '报道', publisher: '新华社', url: 'https://news.test-site.cn/r/1', officialIssuer: '某市市场监管局' }
+  const res = run([baseEvent({ verificationStatus: 'officially_confirmed', sources: [src] })])
+  assert.ok(!has(res, /\[8 来源\]/))
+  assert.ok(res.warnings.some((w) => /官方原始发布链接/.test(w.message)))
+  const res2 = run([baseEvent({ sources: [{ ...src, type: 'other' }] })])
+  assert.ok(has(res2, /officialIssuer 只能用于/))
+})
+
 test('9 data-index.json 与实际数据不一致', () => {
   const stale = JSON.stringify({ schemaVersion: 1, dataset: 'official', lastUpdated: null, totalEvents: 0, years: [] })
   const res = run([baseEvent()], { rawFiles: { 'data-index.json': stale }, fixIndex: false })

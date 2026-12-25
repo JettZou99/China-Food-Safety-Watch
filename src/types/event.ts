@@ -41,6 +41,8 @@ export interface EventSource {
   publishedDate?: LooseDate | null
   accessedDate?: LooseDate | null
   archiveUrl?: string | null
+  /** 该新闻报道转述的官方通报发布机构 */
+  officialIssuer?: string | null
   note?: string | null
 }
 
