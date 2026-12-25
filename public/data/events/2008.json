@@ -1,5 +1,82 @@
 {
   "schemaVersion": 1,
   "year": 2008,
-  "events": []
+  "events": [
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2008-0001",
+      "title": "三鹿婴幼儿奶粉三聚氰胺事件",
+      "date": "2008",
+      "firstReportedDate": "2008-09",
+      "location": {
+        "province": "河北省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "涉事企业为河北三鹿集团；问题奶粉流向全国多地"
+      },
+      "category": "infant_food",
+      "eventTypes": [
+        "illegal_addition"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "judicial",
+      "summary": "2008年9月，多地婴儿食用三鹿集团生产的奶粉后患肾结石，问题随之曝光。调查发现，部分奶站和中间商向原奶中添加工业化学品三聚氰胺，使蛋白质检测结果虚高。据新华社报道，同年8月初至9月中旬三鹿生产了904吨受污染的婴幼儿配方奶粉。质检部门在20多家企业的近70种乳制品中检出三聚氰胺。卫生部称，此次污染可能导致至少6名婴儿死亡，另有29.6万名婴幼儿出现泌尿系统问题。",
+      "handling": {
+        "result": "2009年1月22日，河北石家庄的法院作出一审判决：三鹿集团原董事长被判处无期徒刑；三人被判处死刑（其中一人缓期执行），两人被判处无期徒刑，另有多人被判处5至15年有期徒刑；三鹿集团及部分高管被处以巨额罚金。三鹿集团已申请破产。",
+        "rectification": "据中国乳制品工业协会，22家涉事乳企承诺对患儿给予一次性赔偿，并筹资承担后续医疗费用。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Death sentences in China tainted milk case",
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2009/WORLD/asiapcf/01/22/china.tainted.milk/",
+          "publishedDate": "2009-01-22",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "石家庄当地法院；卫生部",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2008-08",
+          "type": "occurrence",
+          "description": "8月初至9月中旬，三鹿生产904吨受污染婴幼儿配方奶粉",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2008-09",
+          "type": "exposure",
+          "description": "婴儿患肾结石与三鹿奶粉的关联曝光",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2008-09",
+          "type": "investigation",
+          "description": "三鹿集团多名高管被逮捕",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2009-01-22",
+          "type": "judicial",
+          "description": "法院一审判决，三人被判死刑（一人缓期执行）",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
 }

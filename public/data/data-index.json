@@ -2,15 +2,21 @@
   "schemaVersion": 1,
   "dataset": "official",
   "lastUpdated": "2026-12-25",
-  "totalEvents": 10,
+  "totalEvents": 27,
   "years": [
     {
       "year": 2006,
       "file": "events/2006.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 2,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "北京市": 1,
+        "河北省": 1
+      },
+      "categories": {
+        "catering": 1,
+        "eggs": 1
+      }
     },
     {
       "year": 2007,
@@ -23,18 +29,28 @@
     {
       "year": 2008,
       "file": "events/2008.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 1,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "河北省": 1
+      },
+      "categories": {
+        "infant_food": 1
+      }
     },
     {
       "year": 2009,
       "file": "events/2009.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 2,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "上海市": 1,
+        "浙江省": 1
+      },
+      "categories": {
+        "dairy": 1,
+        "edible_oil": 1
+      }
     },
     {
       "year": 2010,
@@ -47,26 +63,45 @@
     {
       "year": 2011,
       "file": "events/2011.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 3,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "上海市": 1,
+        "河南省": 1,
+        "甘肃省": 1
+      },
+      "categories": {
+        "dairy": 1,
+        "grain": 1,
+        "meat": 1
+      }
     },
     {
       "year": 2012,
       "file": "events/2012.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 1,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "湖南省": 1
+      },
+      "categories": {
+        "alcohol": 1
+      }
     },
     {
       "year": 2013,
       "file": "events/2013.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 3,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "上海市": 1,
+        "广东省": 1,
+        "江苏省": 1
+      },
+      "categories": {
+        "grain": 1,
+        "meat": 2
+      }
     },
     {
       "year": 2014,
@@ -87,10 +122,14 @@
     {
       "year": 2016,
       "file": "events/2016.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 1,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "上海市": 1
+      },
+      "categories": {
+        "catering": 1
+      }
     },
     {
       "year": 2017,
@@ -103,34 +142,50 @@
     {
       "year": 2018,
       "file": "events/2018.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 1,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "上海市": 1
+      },
+      "categories": {
+        "catering": 1
+      }
     },
     {
       "year": 2019,
       "file": "events/2019.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 1,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "四川省": 1
+      },
+      "categories": {
+        "catering": 1
+      }
     },
     {
       "year": 2020,
       "file": "events/2020.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 1,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "黑龙江省": 1
+      },
+      "categories": {
+        "grain": 1
+      }
     },
     {
       "year": 2021,
       "file": "events/2021.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 1,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "河北省": 1
+      },
+      "categories": {
+        "meat": 1
+      }
     },
     {
       "year": 2022,

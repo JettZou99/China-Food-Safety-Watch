@@ -1,5 +1,203 @@
 {
   "schemaVersion": 1,
   "year": 2013,
-  "events": []
+  "events": [
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2013-0001",
+      "title": "广州大米及米粉镉含量超标事件",
+      "date": "2013",
+      "firstReportedDate": "2013-05",
+      "location": {
+        "province": "广东省",
+        "city": "广州市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "超标大米购自湖南省，米粉产自东莞两家工厂"
+      },
+      "category": "grain",
+      "eventTypes": [
+        "heavy_metal"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "under_investigation",
+      "summary": "2013年5月，广州市食品药品监督管理局通报，专项检查发现6批次大米和2批次米粉镉含量超过国家标准。两家餐馆和两所高校食堂的大米也被检出镉超标。超标大米购自湖南，米粉由东莞两家工厂生产。据广州市疾控部门消息，当时未发现镉中毒病例。",
+      "handling": {
+        "result": "问题大米和米粉已全部封存，涉事米粉企业承诺召回已售产品。",
+        "rectification": "广州市食药监局表示将扩大大米及相关产品的检查范围。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Tainted rice scandal hits Guangzhou eateries",
+          "publisher": "China Daily（中国日报网）",
+          "url": "https://language.chinadaily.com.cn/a/201305/21/WS5b1f3575a31001b82571fc16.html",
+          "publishedDate": "2013-05-21",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "广州市食品药品监督管理局",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2013-05-19",
+          "type": "official_response",
+          "description": "广州市食药监局公布镉超标检测结果",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2013-05",
+          "type": "rectification",
+          "description": "封存问题产品，扩大检查范围",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2013-0002",
+      "title": "江苏江阴狐狸肉、鼠肉冒充羊肉案",
+      "date": "2013",
+      "firstReportedDate": "2013-05-02",
+      "location": {
+        "province": "江苏省",
+        "city": "无锡市",
+        "district": "江阴市",
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "district",
+        "note": "据公安部通报，涉案团伙作案三年以上，产品销往上海和江苏"
+      },
+      "category": "meat",
+      "eventTypes": [
+        "counterfeit",
+        "illegal_addition"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "judicial",
+      "summary": "2013年5月，公安部通报江苏江阴一犯罪团伙用狐狸肉、水貂肉和鼠肉，添加明胶、胭脂红、硝酸盐等物质冒充羊肉，在上海和江苏的农贸市场销售。三年多时间里，该团伙涉案金额超过1000万元。上海市随后追查流向，发现9家熟食店购入了假羊肉。",
+      "handling": {
+        "result": "63名犯罪嫌疑人被逮捕。上海市关闭1家熟食店，责令8家停业整改，销毁假羊肉70多公斤，8名经营者被移送审查起诉。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Shanghai shops closed in fake mutton scandal",
+          "publisher": "China Daily（中国日报网）",
+          "url": "https://language.chinadaily.com.cn/a/201305/07/WS5b1f3531a31001b82571fc06.html",
+          "publishedDate": "2013-05-07",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "公安部；上海市食品安全部门",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2013-05-02",
+          "type": "official_response",
+          "description": "公安部通报假羊肉案，63人被捕",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2013-05-06",
+          "type": "penalty",
+          "description": "上海通报追查结果，查处9家熟食店",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2013-0003",
+      "title": "上海福喜食品使用过期原料事件",
+      "date": "2013-03",
+      "firstReportedDate": "2014-07",
+      "location": {
+        "province": "上海市",
+        "city": "上海市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "涉及上海福喜及河北福喜两家公司，产品供应多家快餐连锁企业"
+      },
+      "category": "meat",
+      "eventTypes": [
+        "spoiled_expired",
+        "counterfeit"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "judicial",
+      "summary": "2014年7月，上海一档电视新闻节目经过两个月的暗访，报道上海福喜食品有限公司向客户提供用过期肉品重新加工的产品，上海食品监管部门随即进厂调查。法院查明，2013年3月至2014年7月，上海福喜和河北福喜因产品不合格被客户退货、终止订单后，部分管理人员为减少损失，指使员工将不合格产品重新包装或作为原料加工新产品，使问题产品流入市场。例如，2014年6月，一批已过保质期的冷冻牛排被重新加工，标注新生产日期后出售。",
+      "handling": {
+        "result": "2016年2月1日，上海市嘉定区人民法院以生产、销售伪劣产品罪对上海福喜、河北福喜各判处罚金120万元；一名高管被判处有期徒刑3年、罚金10万元并驱逐出境；另有9人被判处19至32个月有期徒刑，并处罚金。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "official",
+          "title": "2 Husi branches fined for scandal",
+          "publisher": "中国法院网英文版（最高人民法院主办）",
+          "url": "https://english.court.gov.cn/2016-02/02/c_767156.htm",
+          "publishedDate": "2016-02-02",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2013-03",
+          "type": "occurrence",
+          "description": "涉事公司开始将不合格及过期产品重新包装或加工",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2014-07",
+          "type": "exposure",
+          "description": "上海电视节目暗访报道曝光",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2014-07",
+          "type": "investigation",
+          "description": "上海食品监管部门进厂调查",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2016-02-01",
+          "type": "judicial",
+          "description": "嘉定区人民法院一审判决",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -1,5 +1,88 @@
 {
   "schemaVersion": 1,
   "year": 2021,
-  "events": []
+  "events": [
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2021-0001",
+      "title": "河北青县养殖户使用“瘦肉精”喂羊事件",
+      "date": "2021",
+      "firstReportedDate": "2021-03-15",
+      "location": {
+        "province": "河北省",
+        "city": "沧州市",
+        "district": "青县",
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "district",
+        "note": null
+      },
+      "category": "meat",
+      "eventTypes": [
+        "illegal_addition"
+      ],
+      "verificationStatus": "media_reported",
+      "handlingStatus": "under_investigation",
+      "summary": "2021年3月15日央视“3·15”晚会报道，河北青县部分养殖户给羊使用国家自2002年起禁用的瘦肉精，并有未经检疫的羊肉在路边交易。农业农村部当晚表示，已要求河北、河南两省组织查处，并会同有关部门追查瘦肉精来源。次日，沧州市逮捕两名涉嫌协助养殖户使用瘦肉精的经营者。",
+      "handling": {
+        "result": "沧州市逮捕两名涉案人员，并追查瘦肉精来源。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China to investigate use of banned drug in sheep farms",
+          "publisher": "Reuters（经 The Straits Times 转载）",
+          "url": "https://www.straitstimes.com/asia/east-asia/china-to-investigate-use-of-banned-drug-in-sheep-farms",
+          "publishedDate": "2021-03-15",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "农业农村部",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "China's Cangzhou Starts Probe Into Steroid-Like Drug in Mutton",
+          "publisher": "Yicai Global（第一财经）",
+          "url": "https://www.yicaiglobal.com/news/china-cangzhou-starts-probe-into-steroid-like-drug-in-mutton",
+          "publishedDate": "2021-03-16",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "沧州市人民政府",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2021-03-15",
+          "type": "exposure",
+          "description": "央视“3·15”晚会曝光使用瘦肉精喂羊",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2021-03-15",
+          "type": "official_response",
+          "description": "农业农村部要求河北、河南组织查处",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2021-03-16",
+          "type": "investigation",
+          "description": "沧州市逮捕两名涉案人员",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "CFSW-2011-0001"
+      ]
+    }
+  ]
 }

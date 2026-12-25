@@ -1,5 +1,85 @@
 {
   "schemaVersion": 1,
   "year": 2012,
-  "events": []
+  "events": [
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2012-0001",
+      "title": "湖南酒鬼酒塑化剂含量问题事件",
+      "date": "2012-11",
+      "firstReportedDate": "2012-11",
+      "location": {
+        "province": "湖南省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": null
+      },
+      "category": "alcohol",
+      "eventTypes": [
+        "other"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "under_investigation",
+      "summary": "2012年11月，一家财经媒体委托第三方检测机构对酒鬼酒白酒进行检测，报道称检出高含量塑化剂。11月19日，酒鬼酒公司股票停牌。11月21日，湖南省产品质量监督检验研究院公布，在该品牌白酒中检出邻苯二甲酸二丁酯（DBP），最高为每千克1.04毫克，并责令企业查明来源。报道指出，当时国内尚无规范白酒中塑化剂含量的国家标准，塑化剂可能来自生产环节中的塑料容器或管道。",
+      "handling": {
+        "result": "湖南质检部门责令企业查明塑化剂来源。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Liquor Maker Suspends Trading of Shares over Chemical Worries",
+          "publisher": "Caixin Global（财新）",
+          "url": "https://www.caixinglobal.com/2012-11-21/liquor-maker-suspends-trading-of-shares-over-chemical-worries-101014996.html",
+          "publishedDate": "2012-11-21",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": null,
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "Baijiu, China's Latest \"Food\" Scandal",
+          "publisher": "Business Insider（转载自 China Hearsay）",
+          "url": "https://www.businessinsider.com/baijiu-chinas-latest-food-scandal-2012-12",
+          "publishedDate": "2012-11-22",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "湖南省产品质量监督检验研究院",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2012-11",
+          "type": "exposure",
+          "description": "媒体委托检测称酒鬼酒塑化剂含量偏高",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2012-11-19",
+          "type": "follow_up",
+          "description": "酒鬼酒公司股票停牌",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2012-11-21",
+          "type": "official_response",
+          "description": "湖南质检部门公布检测结果并责令查明来源",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    }
+  ]
 }

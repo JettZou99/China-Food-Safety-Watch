@@ -1,5 +1,75 @@
 {
   "schemaVersion": 1,
   "year": 2020,
-  "events": []
+  "events": [
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2020-0001",
+      "title": "黑龙江鸡西家庭聚餐“酸汤子”米酵菌酸中毒事件",
+      "date": "2020-10-05",
+      "firstReportedDate": "2020-10",
+      "location": {
+        "province": "黑龙江省",
+        "city": "鸡西市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "家庭自制食品"
+      },
+      "category": "grain",
+      "eventTypes": [
+        "poisoning",
+        "microbial"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "unknown",
+      "summary": "2020年10月5日，黑龙江鸡西一户家庭聚餐，9人食用了用发酵玉米面自制的“酸汤子”，数小时后相继发病，最终全部死亡。黑龙江省卫健委10月12日通报，在食物和患者胃液中检出高浓度米酵菌酸。米酵菌酸是椰毒假单胞菌产生的毒素，中毒病死率可达40%至100%。调查还发现，制作原料已冷冻存放近一年。",
+      "handling": {
+        "result": null,
+        "rectification": "专家提醒公众不要食用浸泡或霉变玉米，不要自制、食用发酵粮食制品。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "9 in family die after eating homemade corn noodles",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/202010/19/WS5f8d85bda31024ad0ba7fa24.html",
+          "publishedDate": "2020-10-19",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "黑龙江省卫生健康委员会",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2020-10-05",
+          "type": "occurrence",
+          "description": "家庭聚餐9人食用自制酸汤子后中毒",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2020-10-12",
+          "type": "official_response",
+          "description": "黑龙江省卫健委通报检出米酵菌酸",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2020-10-19",
+          "type": "follow_up",
+          "description": "最后一名患者经抢救无效死亡",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
 }

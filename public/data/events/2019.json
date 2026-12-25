@@ -1,5 +1,94 @@
 {
   "schemaVersion": 1,
   "year": 2019,
-  "events": []
+  "events": [
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2019-0001",
+      "title": "四川成都温江一学校食堂食品安全争议事件",
+      "date": "2019-03",
+      "firstReportedDate": "2019-03-12",
+      "location": {
+        "province": "四川省",
+        "city": "成都市",
+        "district": "温江区",
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "district",
+        "note": "成都七中实验学校（各报道对学校名称表述不一）"
+      },
+      "category": "catering",
+      "eventTypes": [
+        "spoiled_expired"
+      ],
+      "verificationStatus": "disputed",
+      "handlingStatus": "rectifying",
+      "summary": "2019年3月12日，成都温江一所学校的家长在网上发布食堂食品发霉变质的照片，称孩子出现腹泻等症状，引发大批家长聚集。市场监管部门抽检18份样品，只有用土豆淀粉制作的粉条发霉不合格，其余未见问题。卫健部门称就诊学生中未发现食源性疾病暴发。警方通报称，三名家长在储藏室拍摄的部分照片系人为撒放调料造假，三人被拘留。",
+      "handling": {
+        "result": "区教育局局长、区市场监管局副局长因监管不力被停职；学校投资方及学校法定代表人被立案调查，校董会改组，校长被撤换；学校终止与食材供应商的合同；22.5公斤不合格粉条被没收。",
+        "rectification": "温江区称已采取八项措施加强学校管理。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Authorities update on Chengdu school canteen food safty",
+          "publisher": "新华社（经中国日报转载）",
+          "url": "https://www.chinadaily.com.cn/a/201903/18/WS5c8e71dfa3106c65c34ef0b7.html",
+          "publishedDate": "2019-03-17",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "成都市有关部门",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "3 parents detained over fake photos of bad food",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/201903/18/WS5c8ef4aea3106c65c34ef1bf.html",
+          "publishedDate": "2019-03-18",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "成都市政府新闻办公室；温江区警方",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2019-03-12",
+          "type": "exposure",
+          "description": "家长在网上发布食堂食品变质照片",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2019-03-13",
+          "type": "follow_up",
+          "description": "36名学生到医院检查；学校道歉并终止与供应商合同",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2019-03-15",
+          "type": "investigation",
+          "description": "市场监管部门抽检发现粉条发霉；两名官员被停职",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2019-03-17",
+          "type": "official_response",
+          "description": "成都通报检测结果，三名家长因照片造假被拘留",
+          "sources": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -1,5 +1,137 @@
 {
   "schemaVersion": 1,
   "year": 2006,
-  "events": []
+  "events": [
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2006-0001",
+      "title": "北京食用生螺肉致广州管圆线虫病事件",
+      "date": "2006-06",
+      "firstReportedDate": "2006-08",
+      "location": {
+        "province": "北京市",
+        "city": "北京市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "患者均在同一餐饮企业就餐"
+      },
+      "category": "catering",
+      "eventTypes": [
+        "other"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "unknown",
+      "summary": "2006年，北京多名食客在一家餐馆食用凉拌螺肉后患上广州管圆线虫病（一种寄生虫引起的脑膜炎）。首例患者于当年6月确诊。据北京市卫生局通报，截至8月下旬已有70人患病。北京市卫生局随后发布紧急通知，禁止全市餐馆销售生的或半生的淡水螺类。",
+      "handling": {
+        "result": null,
+        "rectification": "北京市卫生局发布紧急通知，禁止餐馆销售生的或半生的淡水螺类。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Snails linked to Beijing meningitis cases",
+          "publisher": "UPI（经 Medical Xpress 转载）",
+          "url": "https://medicalxpress.com/news/2006-08-snails-linked-beijing-meningitis-cases.html",
+          "publishedDate": "2006-08-23",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "北京市卫生局（据中国日报报道）",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2006-06",
+          "type": "occurrence",
+          "description": "首例患者在北京友谊医院确诊",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2006-08-20",
+          "type": "official_response",
+          "description": "北京市卫生局发布紧急通知，禁售生或半生淡水螺",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2006-0002",
+      "title": "河北“红心鸭蛋”含苏丹红事件",
+      "date": "2006-11",
+      "firstReportedDate": "2006-11",
+      "location": {
+        "province": "河北省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "问题鸭蛋在北京市场被下架"
+      },
+      "category": "eggs",
+      "eventTypes": [
+        "illegal_addition"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "unknown",
+      "summary": "2006年11月，央视报道河北部分养殖户在鸭饲料中添加“红药”，使鸭蛋蛋黄颜色更红。该添加物被认为含有工业染料苏丹红IV号，属于禁止在食品中使用的物质。北京有关部门随即禁售相关红心咸鸭蛋并开展调查。据新华社报道，当时食品安全主管部门查出7家企业用苏丹红生产红心咸鸭蛋。",
+      "handling": {
+        "result": "北京禁止销售涉事红心鸭蛋；主管部门查出7家涉事企业。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Beijing bans red-yolk duck eggs",
+          "publisher": "UPI（经 Medical Xpress 转载）",
+          "url": "https://medicalxpress.com/news/2006-11-beijing-red-yolk-duck-eggs.html",
+          "publishedDate": "2006-11-14",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "北京市有关部门（据新华社报道）",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "China issues new regulations to tighten supervision of food additives",
+          "publisher": "新华社（经央视国际转载）",
+          "url": "https://english.cctv.com/20100423/101629.shtml",
+          "publishedDate": "2010-04-22",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国家食品安全主管部门（据新华社报道）",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2006-11",
+          "type": "exposure",
+          "description": "央视报道鸭饲料中添加含苏丹红的“红药”",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2006-11",
+          "type": "official_response",
+          "description": "北京禁售涉事红心鸭蛋并开展调查",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
 }

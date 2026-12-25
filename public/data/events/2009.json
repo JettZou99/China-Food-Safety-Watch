@@ -1,5 +1,149 @@
 {
   "schemaVersion": 1,
   "year": 2009,
-  "events": []
+  "events": [
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2009-0001",
+      "title": "上海熊猫乳品三聚氰胺问题乳品事件",
+      "date": "2009",
+      "firstReportedDate": "2009-12",
+      "location": {
+        "province": "上海市",
+        "city": "上海市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "同期陕西等地亦发现问题乳粉"
+      },
+      "category": "dairy",
+      "eventTypes": [
+        "illegal_addition"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "judicial",
+      "summary": "2009年12月，上海熊猫乳品公司三人涉嫌生产、销售含三聚氰胺的乳粉被提起公诉。全国食品安全整顿工作办公室表示，这些案件说明2008年召回的问题奶粉未被彻底销毁，被非法重新用于生产新产品。2010年2月，该办公室向16个省份派出督查组。同期，陕西一家乳品企业也有三人因涉嫌销售问题乳粉被警方拘留。",
+      "handling": {
+        "result": "上海熊猫乳品公司三人被提起公诉；当地警方称该公司产品已全部召回。",
+        "rectification": "全国食品安全整顿工作办公室派出8个督查组赴16个省份督促彻查。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China dispatches food safety inspectors after melamine-contaminated milk resurfaces",
+          "publisher": "新华社（经央视国际转载）",
+          "url": "https://english.cctv.com/20100203/101512.shtml",
+          "publishedDate": "2010-02-02",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "全国食品安全整顿工作办公室",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2009-12",
+          "type": "judicial",
+          "description": "上海熊猫乳品公司三人被提起公诉",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2010-02-02",
+          "type": "official_response",
+          "description": "全国食品安全整顿办派出督查组赴16省",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "relatedEvents": [
+        "CFSW-2008-0001"
+      ]
+    },
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2009-0002",
+      "title": "浙江、山东、河南等地“地沟油”案",
+      "date": "2009",
+      "firstReportedDate": "2011-09-13",
+      "location": {
+        "province": "浙江省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "警方在浙江、山东、河南查处；废油收购自浙江、四川、贵州；行动涉及14个省份"
+      },
+      "category": "edible_oil",
+      "eventTypes": [
+        "counterfeit"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "judicial",
+      "summary": "据公安部2011年9月13日通报，自2009年起，一个犯罪团伙以加工生物柴油为名，从浙江、四川、贵州收购餐厨废油，加工成食用油流入市场。警方于2011年3月接到线索，经过四个月侦查，在浙江、山东、河南捣毁6处窝点，抓获32人，查获地沟油100多吨。",
+      "handling": {
+        "result": "32人被警方抓获，查获地沟油100多吨。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Mass arrests in China illegal 'gutter oil' police sting",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.com/news/world-asia-pacific-14894070",
+          "publishedDate": "2011-09-13",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "公安部",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "32 held over 'gutter' oil scam",
+          "publisher": "AFP（经 IOL 转载）",
+          "url": "https://iol.co.za/news/world/2011-09-13-32-held-over-gutter-oil-scam/",
+          "publishedDate": "2011-09-13",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "公安部",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2009",
+          "type": "occurrence",
+          "description": "涉案团伙开始以生物柴油为名收购餐厨废油加工成食用油",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2011-03",
+          "type": "investigation",
+          "description": "警方接到线索并展开侦查",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2011-09-13",
+          "type": "official_response",
+          "description": "公安部通报案件，32人被抓获",
+          "sources": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
 }

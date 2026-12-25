@@ -1,5 +1,86 @@
 {
   "schemaVersion": 1,
   "year": 2016,
-  "events": []
+  "events": [
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2016-0001",
+      "title": "外卖平台“饿了么”入驻无证餐馆问题",
+      "date": "2016",
+      "firstReportedDate": "2016-03-15",
+      "location": {
+        "province": "上海市",
+        "city": "上海市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "平台运营方由上海市食药监局调查；涉事商户分布多地，央视暗访涉及河北"
+      },
+      "category": "catering",
+      "eventTypes": [
+        "unlicensed",
+        "hygiene"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "penalized",
+      "summary": "2016年3月15日央视“3·15”晚会报道，外卖平台“饿了么”允许无证、卫生条件不合格的商户入驻。上海市食品药品监督管理局牵头对平台运营方开展调查，多地监管部门查处了平台上的部分无证商户。“饿了么”道歉，承诺下架违规商户并加强审核。",
+      "handling": {
+        "result": "上海市食药监局曾因平台允许无资质商户经营，对运营方罚款12万元。不同报道对该处罚的时间说法不一（2015年11月或2016年3月）。",
+        "rectification": "2016年7月，国家食药监总局宣布将出台网络餐饮服务监管规定，要求平台审核入网商户资质。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "TV sting prompts official investigation into leading food delivery app",
+          "publisher": "FoodNavigator-Asia",
+          "url": "https://www.foodnavigator.com/Article/2016/03/21/TV-sting-prompts-official-investigation-into-leading-food-delivery-app/",
+          "publishedDate": "2016-03-21",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "上海市食品药品监督管理局",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "China's delivery platforms get new food safety regulations",
+          "publisher": "FoodNavigator-Asia",
+          "url": "https://www.foodnavigator.com/Article/2016/07/26/China-s-delivery-platforms-get-new-food-safety-regulations/",
+          "publishedDate": "2016-07-26",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国家食品药品监督管理总局",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2016-03-15",
+          "type": "exposure",
+          "description": "央视“3·15”晚会曝光平台入驻无证商户",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2016-03",
+          "type": "investigation",
+          "description": "上海市食药监局牵头调查",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2016-07",
+          "type": "follow_up",
+          "description": "国家食药监总局宣布网络餐饮服务监管新规",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    }
+  ]
 }

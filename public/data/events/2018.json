@@ -1,5 +1,75 @@
 {
   "schemaVersion": 1,
   "year": 2018,
-  "events": []
+  "events": [
+    {
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "id": "CFSW-2018-0001",
+      "title": "上海浦东一民办学校食堂使用过期食材事件",
+      "date": "2018-10",
+      "firstReportedDate": "2018-10",
+      "location": {
+        "province": "上海市",
+        "city": "上海市",
+        "district": "浦东新区",
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "district",
+        "note": "张江高科技园区内一所民办学校"
+      },
+      "category": "catering",
+      "eventTypes": [
+        "spoiled_expired",
+        "hygiene"
+      ],
+      "verificationStatus": "media_reported",
+      "handlingStatus": "rectifying",
+      "summary": "2018年10月，上海浦东一所民办学校的家长在突击检查学校厨房时，发现腐烂变质的蔬菜和不卫生的环境，部分食品包装上的保质期被涂改或用新标签覆盖。警方到校封存食品，并将21份原料和半成品样品送检。",
+      "handling": {
+        "result": "学校被责令终止与原餐饮供应商的合作，并提交新的午餐方案、加强食品安全内部管理。有关部门核查该供应商的经营资质，并检查其服务的其他学校。",
+        "rectification": "浦东新区政府表示将对辖区所有学校食堂和厨房开展严格检查。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Shanghai school in hygiene scandal told to clean up its act",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://www.chinadaily.com.cn/a/201810/22/WS5bcd216ca310eff303283aa4.html",
+          "publishedDate": "2018-10-22",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "上海警方",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2018-10-19",
+          "type": "exposure",
+          "description": "家长突击检查学校厨房，发现过期及变质食材",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2018-10",
+          "type": "investigation",
+          "description": "警方封存食品并送检21份样品",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2018-10",
+          "type": "rectification",
+          "description": "学校被责令更换餐饮供应商",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
 }
