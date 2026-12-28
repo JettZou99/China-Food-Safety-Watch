@@ -131,6 +131,17 @@
             0
           ]
         }
+      ],
+      "impactAreas": [
+        {
+          "province": "北京市",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            0
+          ],
+          "note": "问题鸭蛋在北京被禁售下架"
+        }
       ]
     }
   ]

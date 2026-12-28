@@ -143,6 +143,44 @@
             1
           ]
         }
+      ],
+      "impactAreas": [
+        {
+          "province": "四川省",
+          "city": null,
+          "relation": "origin",
+          "sources": [
+            1
+          ],
+          "note": "餐厨废油收购地"
+        },
+        {
+          "province": "贵州省",
+          "city": null,
+          "relation": "origin",
+          "sources": [
+            1
+          ],
+          "note": "餐厨废油收购地"
+        },
+        {
+          "province": "山东省",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            1
+          ],
+          "note": "警方捣毁窝点所在地"
+        },
+        {
+          "province": "河南省",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            1
+          ],
+          "note": "警方捣毁窝点所在地"
+        }
       ]
     }
   ]

@@ -5,6 +5,8 @@ import type { FoodSafetyEvent } from '@/types/event'
 import { COLORS, baseTooltip, echarts } from '@/charts/echarts'
 import { MAP_NAME, ensureChinaMap } from '@/charts/geo'
 import { clusterEvents, type Cluster } from '@/charts/cluster'
+import { buildFlows, type FlowLine } from '@/charts/flows'
+import { IMPACT_RELATION } from '@/data/labels'
 
 const props = withDefaults(
   defineProps<{
@@ -12,9 +14,11 @@ const props = withDefaults(
     selectedProvince?: string | null
     /** 是否显示事件标记（统计页热力图可关闭） */
     showMarkers?: boolean
+    /** 聚焦的事件：只为这些事件绘制影响范围飞线，其余标记变淡 */
+    focusEvents?: FoodSafetyEvent[]
     height?: string
   }>(),
-  { selectedProvince: null, showMarkers: true, height: '560px' },
+  { selectedProvince: null, showMarkers: true, focusEvents: () => [], height: '560px' },
 )
 
 const emit = defineEmits<{
@@ -31,6 +35,69 @@ let clusters: { point: Cluster[]; region: Cluster[] } = { point: [], region: [] 
 let zoom = 1
 let ro: ResizeObserver | null = null
 let roamTimer: number | undefined
+let flowLines: FlowLine[] = []
+const flowInfo = ref<{ lines: number; relations: string[]; nationwide: string[] }>({ lines: 0, relations: [], nationwide: [] })
+
+function focusSet() {
+  return new Set(props.focusEvents.map((e) => e.id))
+}
+
+/** 影响范围飞线与影响地标注 */
+function flowSeries() {
+  const flows = buildFlows(props.focusEvents, anchors)
+  flowLines = flows.lines
+  flowInfo.value = {
+    lines: flows.lines.length,
+    relations: [...new Set([...flows.provinces.values()])],
+    nationwide: flows.nationwide.map((e) => e.title),
+  }
+  const targets = new Map<string, { coord: [number, number]; color: string }>()
+  for (const [province, relation] of flows.provinces) {
+    const a = anchors.get(province)
+    if (a) targets.set(province, { coord: a, color: IMPACT_RELATION[relation].color })
+  }
+  return {
+    regions: [...flows.provinces.entries()].map(([name, relation]) => ({
+      name,
+      itemStyle: { borderColor: IMPACT_RELATION[relation].color, borderWidth: 1.6 },
+      label: { show: true, color: IMPACT_RELATION[relation].color, fontSize: 11 },
+    })),
+    series: [
+      {
+        id: 'impact-lines',
+        name: '影响范围',
+        type: 'lines',
+        coordinateSystem: 'geo',
+        geoIndex: 0,
+        zlevel: 3,
+        silent: false,
+        symbol: ['none', 'arrow'],
+        symbolSize: 9,
+        data: flows.lines.map((l) => ({
+          coords: l.coords,
+          lineStyle: { color: IMPACT_RELATION[l.area.relation].color },
+        })),
+        lineStyle: { width: 1.8, type: 'dashed', curveness: 0.25, opacity: 0.95 },
+        emphasis: { lineStyle: { width: 3 } },
+      },
+      {
+        id: 'impact-points',
+        name: '影响地',
+        type: 'scatter',
+        coordinateSystem: 'geo',
+        geoIndex: 0,
+        zlevel: 3,
+        silent: true,
+        symbolSize: 7,
+        data: [...targets.entries()].map(([name, t]) => ({
+          name,
+          value: t.coord,
+          itemStyle: { color: 'rgba(20,21,24,0.9)', borderColor: t.color, borderWidth: 2 },
+        })),
+      },
+    ],
+  }
+}
 
 function provinceCounts() {
   const m = new Map<string, number>()
@@ -46,8 +113,15 @@ function markerSeries() {
   if (!props.showMarkers) return [] as object[]
   const all = clusterEvents(props.events, anchors, zoom)
   clusters = { point: all.filter((c) => c.precise), region: all.filter((c) => !c.precise) }
+  const focus = focusSet()
+  const dim = focus.size > 0
   const toData = (list: Cluster[]) =>
-    list.map((c) => ({ name: c.label, value: [c.coord[0], c.coord[1], c.events.length] }))
+    list.map((c) => ({
+      name: c.label,
+      value: [c.coord[0], c.coord[1], c.events.length],
+      itemStyle: { opacity: dim && !c.events.some((e) => focus.has(e.id)) ? 0.28 : 1 },
+      label: { opacity: dim && !c.events.some((e) => focus.has(e.id)) ? 0.4 : 1 },
+    }))
   const label = {
     show: true,
     formatter: (p: { value: number[] }) => String(p.value[2]),
@@ -91,13 +165,24 @@ function render(keepView = true) {
   const counts = provinceCounts()
   const max = Math.max(1, ...counts.values())
   const prevGeo = keepView ? ((c.getOption()?.geo as any[]) ?? [])[0] : null
+  const flows = flowSeries()
+  const selectedRegion = props.selectedProvince
+    ? [{ name: props.selectedProvince, itemStyle: { borderColor: '#ffd166', borderWidth: 2 }, label: { show: true, color: '#ffd166' } }]
+    : []
   c.setOption(
     {
       backgroundColor: 'transparent',
       tooltip: {
         ...baseTooltip,
         trigger: 'item',
-        formatter: (p: { seriesType: string; name: string; value: unknown; seriesName: string }) => {
+        formatter: (p: { seriesType: string; seriesId?: string; name: string; value: unknown; seriesName: string; dataIndex: number }) => {
+          if (p.seriesType === 'lines') {
+            const l = flowLines[p.dataIndex]
+            if (!l) return ''
+            const r = IMPACT_RELATION[l.area.relation]
+            const place = `${l.area.province}${l.area.city ? ` · ${l.area.city}` : ''}`
+            return `<b>${l.event.title}</b><br/>${r.label}：${place}${l.area.note ? `<br/><span style="color:${COLORS.muted}">${l.area.note}</span>` : ''}`
+          }
           if (p.seriesType === 'map' || !p.seriesType) {
             if (!p.name) return ''
             return `<b>${p.name}</b><br/>事件：${counts.get(p.name) ?? 0} 条`
@@ -136,9 +221,7 @@ function render(keepView = true) {
           label: { show: true, color: '#fff', fontSize: 11 },
           itemStyle: { areaColor: '#3a3f48', borderColor: COLORS.redSoft },
         },
-        regions: props.selectedProvince
-          ? [{ name: props.selectedProvince, itemStyle: { borderColor: '#ffd166', borderWidth: 2 }, label: { show: true, color: '#ffd166' } }]
-          : [],
+        regions: [...flows.regions.filter((r) => r.name !== props.selectedProvince), ...selectedRegion],
       },
       series: [
         {
@@ -148,6 +231,7 @@ function render(keepView = true) {
           data: [...counts.entries()].map(([name, value]) => ({ name, value })),
         },
         ...markerSeries(),
+        ...flows.series,
       ],
     },
     { replaceMerge: ['series'] },
@@ -196,6 +280,7 @@ onMounted(async () => {
   if (import.meta.env.DEV) (window as unknown as Record<string, unknown>).__cfswMapChart = c
   c.on('click', (p) => {
     const params = p as unknown as { componentType: string; seriesType?: string; seriesId?: string; name: string; dataIndex: number }
+    if (params.seriesType === 'lines' || params.seriesId === 'impact-points') return
     if (params.seriesType === 'scatter') {
       const list = params.seriesId === 'point-markers' ? clusters.point : clusters.region
       const cl = list[params.dataIndex]
@@ -216,7 +301,7 @@ onMounted(async () => {
 })
 
 watch(
-  () => [props.events, props.selectedProvince, props.showMarkers],
+  () => [props.events, props.selectedProvince, props.showMarkers, props.focusEvents],
   () => render(true),
 )
 
@@ -244,6 +329,14 @@ onBeforeUnmount(() => {
       <span><i class="dot solid"></i>具体地点</span>
       <span><i class="dot ring"></i>区域代表点（仅有省/市级位置）</span>
       <span class="muted">数字为聚合事件数 · 滚轮缩放 · 点击省份筛选</span>
+    </div>
+    <div class="flow-legend" v-if="!loadError && (flowInfo.relations.length || flowInfo.nationwide.length)">
+      <span v-for="r in flowInfo.relations" :key="r">
+        <i class="line" :style="{ borderColor: IMPACT_RELATION[r as keyof typeof IMPACT_RELATION].color }"></i>
+        {{ IMPACT_RELATION[r as keyof typeof IMPACT_RELATION].label }}
+      </span>
+      <span v-if="flowInfo.nationwide.length" class="nationwide">影响范围：全国</span>
+      <span class="muted">影响地仅到省级代表点，不代表具体地点</span>
     </div>
     <p class="attribution">底图：DataV.GeoAtlas · 省级行政区划</p>
   </div>
@@ -310,6 +403,35 @@ onBeforeUnmount(() => {
 .dot.ring {
   border: 2px dashed var(--red);
   background: rgba(229, 72, 77, 0.18);
+}
+.flow-legend {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  max-width: 70%;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgba(20, 21, 24, 0.82);
+  border: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text-2);
+  pointer-events: none;
+}
+.flow-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.flow-legend .line {
+  width: 18px;
+  border-top: 2px dashed;
+}
+.flow-legend .nationwide {
+  color: #ffd166;
+  font-weight: 600;
 }
 .attribution {
   position: absolute;

@@ -160,6 +160,27 @@ test('8 核实状态与时间线一致：媒体报道不得含官方环节，官
   assert.deepEqual(res3.errors, [])
 })
 
+test('影响地区：省份枚举、来源引用、重复与事发地相同', () => {
+  const ok = run([baseEvent({ impactAreas: [{ province: '吉林省', relation: 'distribution', sources: [0] }] })])
+  assert.deepEqual(ok.errors, [])
+  const res = run([
+    baseEvent({
+      impactAreas: [
+        { province: '吉林', relation: 'distribution', sources: [0] },
+        { province: '山东省', relation: 'distribution', sources: [3] },
+        { province: '山东省', relation: 'distribution', sources: [0] },
+        { province: '广东省', city: '广州市', relation: 'affected', sources: [0] },
+      ],
+    }),
+  ])
+  assert.ok(has(res, /impactAreas\[0\]\.province/))
+  assert.ok(has(res, /impactAreas\[1\]\.sources 引用了不存在/))
+  assert.ok(has(res, /impactAreas\[2\] 与前面的条目重复/))
+  assert.ok(has(res, /impactAreas\[3\] 与事发地相同/))
+  const res2 = run([baseEvent({ impactAreas: [{ province: '吉林省', relation: 'distribution', sources: [] }] })])
+  assert.ok(has(res2, /\[2 Schema\].*sources/))
+})
+
 test('9 data-index.json 与实际数据不一致', () => {
   const stale = JSON.stringify({ schemaVersion: 1, dataset: 'official', lastUpdated: null, totalEvents: 0, years: [] })
   const res = run([baseEvent()], { rawFiles: { 'data-index.json': stale }, fixIndex: false })

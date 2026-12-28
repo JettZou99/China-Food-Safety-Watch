@@ -60,6 +60,26 @@
             0
           ]
         }
+      ],
+      "impactAreas": [
+        {
+          "province": "湖南省",
+          "city": null,
+          "relation": "origin",
+          "sources": [
+            0
+          ],
+          "note": "超标大米购自湖南"
+        },
+        {
+          "province": "广东省",
+          "city": "东莞市",
+          "relation": "origin",
+          "sources": [
+            0
+          ],
+          "note": "超标米粉由东莞两家工厂生产"
+        }
       ]
     },
     {
@@ -120,6 +140,17 @@
           "sources": [
             0
           ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "上海市",
+          "city": null,
+          "relation": "distribution",
+          "sources": [
+            0
+          ],
+          "note": "上海9家熟食店购入假羊肉"
         }
       ]
     },
@@ -196,6 +227,17 @@
           "sources": [
             0
           ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "河北省",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            0
+          ],
+          "note": "河北福喜同案被判处罚金"
         }
       ]
     }

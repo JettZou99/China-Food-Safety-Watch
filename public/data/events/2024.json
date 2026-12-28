@@ -178,7 +178,18 @@
           ]
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-25",
+      "impactAreas": [
+        {
+          "province": "天津市",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            0
+          ],
+          "note": "涉事企业之一位于天津"
+        }
+      ]
     },
     {
       "id": "CFSW-2024-0003",

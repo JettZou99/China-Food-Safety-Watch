@@ -15,6 +15,7 @@ import { indexOverview } from '@/data/stats'
 import { loadYear, yearsWithData } from '@/data/loader'
 import { formatDate } from '@/data/format'
 import { COLORS, baseTooltip } from '@/charts/echarts'
+import { hasImpact } from '@/charts/flows'
 
 const { index, error: indexError } = useIndex()
 const { categories, categoryName } = useDicts()
@@ -36,6 +37,31 @@ const panelEvents = computed(() =>
     'date_desc',
   ),
 )
+// 事发地在外省、但影响地包含所选省份的事件（不计入该省事件数）
+const inboundEvents = computed(() =>
+  province.value
+    ? sortEvents(
+        mapEvents.value.filter(
+          (e) => e.location.province !== province.value && e.impactAreas?.some((a) => a.province === province.value),
+        ),
+        'date_desc',
+      )
+    : [],
+)
+
+// 地图聚焦：悬停列表中的事件时只显示该事件的影响范围；选中省份时显示与该省相关的流入、流出
+const hovered = shallowRef<FoodSafetyEvent | null>(null)
+let hoverTimer: number | undefined
+function hoverEvent(e: FoodSafetyEvent | null) {
+  window.clearTimeout(hoverTimer)
+  // 轻微延迟，避免鼠标划过列表时地图频繁重绘
+  hoverTimer = window.setTimeout(() => (hovered.value = e), e ? 80 : 150)
+}
+const focusEvents = computed<FoodSafetyEvent[]>(() => {
+  if (hovered.value) return [hovered.value]
+  if (province.value) return [...panelEvents.value.filter(hasImpact), ...inboundEvents.value]
+  return []
+})
 const listQuery = computed(() => ({
   year: year.value === null ? undefined : String(year.value),
   category: category.value || undefined,
@@ -170,6 +196,7 @@ const categoryOption = computed<EChartsCoreOption>(() => {
         <ChinaMap
           :events="mapEvents"
           :selected-province="province"
+          :focus-events="focusEvents"
           height="clamp(380px, 62vh, 620px)"
           @province-click="province = $event"
           @cluster-click="onCluster"
@@ -190,10 +217,32 @@ const categoryOption = computed<EChartsCoreOption>(() => {
           v-else-if="(overview?.total ?? 0) === 0"
           :show-actions="true"
         />
-        <EmptyState v-else-if="panelEvents.length === 0" title="当前筛选条件下没有事件" hint="可尝试切换年份、类别或清除省份筛选。" :show-actions="false" />
-        <div v-else class="side-list">
-          <EventCard v-for="e in panelEvents.slice(0, 30)" :key="e.id" :event="e" compact />
+        <EmptyState v-else-if="panelEvents.length === 0 && inboundEvents.length === 0" title="当前筛选条件下没有事件" hint="可尝试切换年份、类别或清除省份筛选。" :show-actions="false" />
+        <div v-else class="side-list" @mouseleave="hoverEvent(null)">
+          <div
+            v-for="e in panelEvents.slice(0, 30)"
+            :key="e.id"
+            @mouseenter="hoverEvent(e)"
+            @focusin="hoverEvent(e)"
+            @focusout="hoverEvent(null)"
+          >
+            <EventCard :event="e" compact />
+          </div>
+          <template v-if="inboundEvents.length">
+            <h3 class="inbound-title">外省事件涉及{{ province }}（{{ inboundEvents.length }}）</h3>
+            <p class="inbound-hint muted">事发地在外省，影响地包含本省；不计入本省事件数。</p>
+            <div
+              v-for="e in inboundEvents"
+              :key="`in-${e.id}`"
+              @mouseenter="hoverEvent(e)"
+              @focusin="hoverEvent(e)"
+              @focusout="hoverEvent(null)"
+            >
+              <EventCard :event="e" compact />
+            </div>
+          </template>
         </div>
+        <p v-if="panelEvents.length" class="hover-hint muted">悬停事件可在地图上查看其影响范围</p>
         <RouterLink v-if="panelEvents.length" class="btn small more" :to="{ name: 'events', query: listQuery }">
           在事件列表中查看{{ panelEvents.length > 30 ? `全部 ${panelEvents.length} 条` : '' }} →
         </RouterLink>
@@ -345,6 +394,19 @@ const categoryOption = computed<EChartsCoreOption>(() => {
 }
 .more {
   margin-top: 10px;
+}
+.inbound-title {
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: #5b9cf2;
+}
+.inbound-hint,
+.hover-hint {
+  margin: 0;
+  font-size: 11px;
+}
+.hover-hint {
+  margin-top: 8px;
 }
 .charts,
 .latest,

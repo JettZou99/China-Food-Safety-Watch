@@ -325,6 +325,28 @@ export function validateAll(opts = {}) {
         W('核实状态为 "已辟谣"，建议附上官方辟谣来源')
       }
 
+      // 影响地区
+      if (Array.isArray(e.impactAreas)) {
+        const seen = new Set()
+        e.impactAreas.forEach((a, i) => {
+          if (!a || typeof a !== 'object') return
+          if (provinceNames.size && a.province && !provinceNames.has(a.province)) {
+            E(`[7 枚举] impactAreas[${i}].province "${a.province}" 不在 regions.json 中（需使用全称）`)
+          }
+          for (const ref of Array.isArray(a.sources) ? a.sources : []) {
+            if (typeof ref === 'number' && (ref < 0 || ref >= sources.length)) {
+              E(`[8 来源] impactAreas[${i}].sources 引用了不存在的来源下标 ${ref}`)
+            }
+          }
+          const key = `${a.relation}|${a.province}|${a.city ?? ''}`
+          if (seen.has(key)) E(`impactAreas[${i}] 与前面的条目重复（${a.province}${a.city ?? ''}，${a.relation}）`)
+          seen.add(key)
+          if (loc && a.province === loc.province && (a.city ?? null) === (loc.city ?? null)) {
+            E(`impactAreas[${i}] 与事发地相同，无需重复记录`)
+          }
+        })
+      }
+
       // 时间线
       if (Array.isArray(e.timeline)) {
         e.timeline.forEach((t, i) => {

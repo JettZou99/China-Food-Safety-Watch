@@ -1,6 +1,6 @@
 // 按需引入 ECharts 模块，减少打包体积
 import * as echarts from 'echarts/core'
-import { BarChart, LineChart, MapChart, PieChart, ScatterChart } from 'echarts/charts'
+import { BarChart, LineChart, LinesChart, MapChart, PieChart, ScatterChart } from 'echarts/charts'
 import {
   GeoComponent,
   GridComponent,
@@ -14,6 +14,7 @@ import { CanvasRenderer } from 'echarts/renderers'
 echarts.use([
   BarChart,
   LineChart,
+  LinesChart,
   MapChart,
   PieChart,
   ScatterChart,

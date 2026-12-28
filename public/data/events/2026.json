@@ -68,7 +68,27 @@
           ]
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-25",
+      "impactAreas": [
+        {
+          "province": "江苏省",
+          "city": "宿迁市",
+          "relation": "distribution",
+          "sources": [
+            0
+          ],
+          "note": "据报道部分白菜运往该地"
+        },
+        {
+          "province": "安徽省",
+          "city": "合肥市",
+          "relation": "distribution",
+          "sources": [
+            0
+          ],
+          "note": "据报道部分白菜运往该地市场"
+        }
+      ]
     },
     {
       "id": "CFSW-2026-0002",
@@ -234,7 +254,29 @@
           ]
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-25",
+      "impactAreas": [
+        {
+          "province": "吉林省",
+          "city": null,
+          "relation": "distribution",
+          "sources": [
+            0,
+            2
+          ],
+          "note": null
+        },
+        {
+          "province": "山东省",
+          "city": null,
+          "relation": "distribution",
+          "sources": [
+            0,
+            2
+          ],
+          "note": null
+        }
+      ]
     }
   ]
 }

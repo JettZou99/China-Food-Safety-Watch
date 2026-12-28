@@ -5,7 +5,8 @@ import VerificationBadge from '@/components/VerificationBadge.vue'
 import { findEvent } from '@/data/loader'
 import { useDicts } from '@/data/store'
 import { formatDate, formatLocation } from '@/data/format'
-import { HANDLING, PRECISION, SEVERITY, SOURCE_TYPE, TIMELINE_TYPE, VERIFICATION } from '@/data/labels'
+import { HANDLING, IMPACT_RELATION, PRECISION, SEVERITY, SOURCE_TYPE, TIMELINE_TYPE, VERIFICATION } from '@/data/labels'
+import ChinaMap from '@/components/ChinaMap.vue'
 import { correctionLink } from '@/config'
 
 const props = defineProps<{ id: string }>()
@@ -82,6 +83,26 @@ function hostOf(s: EventSource) {
             <h2>事件摘要</h2>
             <p class="summary">{{ event.summary }}</p>
             <p class="notice">摘要由贡献者根据下列来源整理，不代表本项目对相关企业或个人的法律评价。事实以官方通报和原始报道为准。</p>
+          </section>
+
+          <section v-if="event.nationwide || event.impactAreas?.length" class="panel" id="impact">
+            <h2>影响范围</h2>
+            <p v-if="event.nationwide" class="nationwide">来源表明该事件影响范围为全国。</p>
+            <ChinaMap :events="[event]" :focus-events="[event]" :selected-province="event.location.province" height="360px" />
+            <ul v-if="event.impactAreas?.length" class="impact-list">
+              <li v-for="(a, i) in event.impactAreas" :key="i">
+                <span class="rel" :style="{ color: IMPACT_RELATION[a.relation].color }">{{ IMPACT_RELATION[a.relation].label }}</span>
+                <span>{{ a.province }}{{ a.city ? ` · ${a.city}` : '' }}</span>
+                <span v-if="a.note" class="muted">{{ a.note }}</span>
+                <span class="refs">
+                  来源：
+                  <a v-for="r in a.sources" :key="r" :href="event.sources[r]?.url" target="_blank" rel="noopener noreferrer nofollow">[{{ r + 1 }}]</a>
+                </span>
+              </li>
+            </ul>
+            <p class="notice">
+              黄色边框为事发地所在省份。影响地只记录来源中明确写到的地区，地图上统一显示在省份代表点，不代表具体地点。影响地不计入“各省事件数”统计。
+            </p>
           </section>
 
           <section class="panel">
@@ -374,6 +395,35 @@ function hostOf(s: EventSource) {
   font-size: 12px;
   color: var(--text-2);
   margin-top: 2px;
+}
+.nationwide {
+  color: #ffd166;
+  margin: 0 0 8px;
+}
+.impact-list {
+  list-style: none;
+  margin: 10px 0 6px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+}
+.impact-list li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+.impact-list .rel {
+  min-width: 84px;
+  font-weight: 600;
+}
+.impact-list .refs {
+  font-size: 12px;
+  color: var(--muted);
+}
+.impact-list .refs a {
+  margin-right: 4px;
 }
 .chip.relay {
   color: #4cc3a5;

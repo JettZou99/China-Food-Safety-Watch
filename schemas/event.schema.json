@@ -102,12 +102,42 @@
       "uniqueItems": true,
       "items": { "type": "string", "pattern": "^(CFSW|DEMO)-\\d{4}-\\d{4}$" }
     },
+    "impactAreas": {
+      "type": "array",
+      "description": "事发地以外的影响地区（产品流向地、原料来源地、涉及地区）。每项必须引用支持它的来源。不计入“各省事件数”统计。",
+      "items": { "$ref": "#/$defs/impactArea" }
+    },
+    "nationwide": {
+      "type": "boolean",
+      "description": "来源明确表明影响范围为全国时为 true。此时不必逐省列出 impactAreas。"
+    },
     "lastUpdated": {
       "type": "string",
       "pattern": "^\\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$"
     }
   },
   "$defs": {
+    "impactArea": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["province", "relation", "sources"],
+      "properties": {
+        "province": { "type": "string", "description": "省级行政区全称，需在 regions.json 中定义" },
+        "city": { "type": ["string", "null"], "description": "仅当来源明确写到城市时填写" },
+        "relation": {
+          "description": "distribution：产品流向地（事发地 → 该地）；origin：原料/问题产品来源地（该地 → 事发地）；affected：其他涉及地区（受害者、召回下架、查处或涉事关联企业所在地）",
+          "enum": ["distribution", "origin", "affected"]
+        },
+        "sources": {
+          "type": "array",
+          "description": "引用 sources 数组的下标（从 0 开始），至少一个",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "integer", "minimum": 0 }
+        },
+        "note": { "type": ["string", "null"], "maxLength": 200 }
+      }
+    },
     "dateLoose": {
       "type": "string",
       "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"

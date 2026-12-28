@@ -53,6 +53,17 @@ export interface TimelineItem {
   sources?: number[]
 }
 
+/** distribution：产品流向地；origin：原料/问题产品来源地；affected：其他涉及地区 */
+export type ImpactRelation = 'distribution' | 'origin' | 'affected'
+
+export interface ImpactArea {
+  province: string
+  city?: string | null
+  relation: ImpactRelation
+  sources: number[]
+  note?: string | null
+}
+
 export interface FoodSafetyEvent {
   id: string
   demo?: boolean
@@ -71,6 +82,10 @@ export interface FoodSafetyEvent {
   timeline: TimelineItem[]
   relatedEvents?: string[]
   notDuplicateOf?: string[]
+  /** 事发地以外的影响地区，不计入“各省事件数” */
+  impactAreas?: ImpactArea[]
+  /** 来源表明影响范围为全国 */
+  nationwide?: boolean
   lastUpdated: string
 }
 

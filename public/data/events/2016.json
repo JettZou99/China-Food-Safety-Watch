@@ -80,6 +80,17 @@
             1
           ]
         }
+      ],
+      "impactAreas": [
+        {
+          "province": "河北省",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            0
+          ],
+          "note": "央视暗访涉及河北"
+        }
       ]
     }
   ]

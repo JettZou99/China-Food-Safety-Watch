@@ -1,12 +1,16 @@
 <script setup lang="ts">
 import type { FoodSafetyEvent } from '@/types/event'
 import { formatDate, formatLocation } from '@/data/format'
-import { HANDLING } from '@/data/labels'
+import { computed } from 'vue'
+import { HANDLING, IMPACT_RELATION } from '@/data/labels'
 import { useDicts } from '@/data/store'
 import VerificationBadge from './VerificationBadge.vue'
 
-defineProps<{ event: FoodSafetyEvent; compact?: boolean }>()
+const props = defineProps<{ event: FoodSafetyEvent; compact?: boolean }>()
 const { categoryName } = useDicts()
+const outside = computed(() => (props.event.impactAreas ?? []).filter((a) => a.province !== props.event.location.province))
+const impactProvinces = computed(() => new Set(outside.value.map((a) => a.province)).size)
+const impactTitle = computed(() => outside.value.map((a) => `${IMPACT_RELATION[a.relation].label}：${a.province}${a.city ? a.city : ''}`).join('\n'))
 </script>
 
 <template>
@@ -21,6 +25,8 @@ const { categoryName } = useDicts()
       <span>📍 {{ formatLocation(event.location) }}</span>
       <span class="chip">{{ categoryName(event.category) }}</span>
       <span class="handling">{{ HANDLING[event.handlingStatus] }}</span>
+      <span v-if="event.nationwide" class="impact" title="来源表明影响范围为全国">影响全国</span>
+      <span v-else-if="impactProvinces > 0" class="impact" :title="impactTitle">涉及 {{ impactProvinces }} 个外省</span>
     </div>
     <p v-if="!compact" class="summary">{{ event.summary }}</p>
   </RouterLink>
@@ -76,6 +82,9 @@ const { categoryName } = useDicts()
 }
 .handling {
   color: var(--muted);
+}
+.impact {
+  color: #5b9cf2;
 }
 .summary {
   margin: 8px 0 0;

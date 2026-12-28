@@ -1,5 +1,6 @@
 import type {
   HandlingStatus,
+  ImpactRelation,
   LocationPrecision,
   Severity,
   SourceType,
@@ -55,6 +56,12 @@ export const TIMELINE_TYPE: Record<TimelineType, string> = {
   rectification: '整改',
   follow_up: '后续进展',
   other: '其他',
+}
+
+export const IMPACT_RELATION: Record<ImpactRelation, { label: string; color: string; desc: string }> = {
+  distribution: { label: '产品流向地', color: '#ff8a8e', desc: '问题产品从事发地流向该地' },
+  origin: { label: '原料来源地', color: '#f2a541', desc: '问题原料或产品从该地流入事发地' },
+  affected: { label: '其他涉及地区', color: '#5b9cf2', desc: '受害者、召回下架、查处或关联涉事企业所在地' },
 }
 
 export const SEVERITY_ORDER: Record<Severity, number> = {
