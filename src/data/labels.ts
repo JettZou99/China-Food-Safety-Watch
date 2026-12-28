@@ -9,7 +9,8 @@ import type {
 
 export const VERIFICATION: Record<VerificationStatus, { label: string; tone: string; desc: string }> = {
   officially_confirmed: { label: '官方证实', tone: 'confirmed', desc: '有政府、监管或司法机关的公开通报证实' },
-  media_reported: { label: '媒体报道', tone: 'reported', desc: '有可靠媒体公开报道，尚未见官方通报' },
+  official_investigating: { label: '官方已介入', tone: 'investigating', desc: '官方已介入调查或采取措施，但尚未公布事实认定结论' },
+  media_reported: { label: '媒体报道', tone: 'reported', desc: '有可靠媒体公开报道，尚未见官方介入或通报' },
   disputed: { label: '存在争议', tone: 'disputed', desc: '各方说法不一或关键事实存疑' },
   refuted: { label: '已辟谣', tone: 'refuted', desc: '官方或权威机构已澄清为不实信息' },
 }

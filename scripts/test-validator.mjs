@@ -150,6 +150,16 @@ test('8 官方证实：转述官方通报的报道仅产生警告', () => {
   assert.ok(has(res2, /officialIssuer 只能用于/))
 })
 
+test('8 核实状态与时间线一致：媒体报道不得含官方环节，官方已介入必须含官方环节', () => {
+  const step = { date: '2020-05-02', type: 'official_response', description: '官方介入', sources: [0] }
+  const res = run([baseEvent({ verificationStatus: 'media_reported', timeline: [step] })])
+  assert.ok(has(res, /\[8 状态\].*媒体报道/))
+  const res2 = run([baseEvent({ verificationStatus: 'official_investigating', timeline: [] })])
+  assert.ok(has(res2, /\[8 状态\].*官方已介入/))
+  const res3 = run([baseEvent({ verificationStatus: 'official_investigating', timeline: [step] })])
+  assert.deepEqual(res3.errors, [])
+})
+
 test('9 data-index.json 与实际数据不一致', () => {
   const stale = JSON.stringify({ schemaVersion: 1, dataset: 'official', lastUpdated: null, totalEvents: 0, years: [] })
   const res = run([baseEvent()], { rawFiles: { 'data-index.json': stale }, fixIndex: false })

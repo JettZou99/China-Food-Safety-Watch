@@ -6,7 +6,7 @@ export type DatasetId = 'official' | 'demo'
 export type LooseDate = string
 
 export type Severity = 'general' | 'larger' | 'major' | 'especially_major' | 'unknown'
-export type VerificationStatus = 'officially_confirmed' | 'media_reported' | 'disputed' | 'refuted'
+export type VerificationStatus = 'officially_confirmed' | 'official_investigating' | 'media_reported' | 'disputed' | 'refuted'
 export type HandlingStatus = 'unknown' | 'under_investigation' | 'penalized' | 'judicial' | 'rectifying' | 'closed'
 export type LocationPrecision = 'province' | 'city' | 'district' | 'point'
 export type CoordinateSystem = 'WGS84' | 'GCJ02' | 'BD09'

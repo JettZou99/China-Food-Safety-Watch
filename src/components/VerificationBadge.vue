@@ -33,6 +33,9 @@ const info = computed(() => VERIFICATION[props.status] ?? { label: props.status,
 .tone-confirmed {
   color: #4cc3a5;
 }
+.tone-investigating {
+  color: #5b9cf2;
+}
 .tone-reported {
   color: #f2a541;
 }

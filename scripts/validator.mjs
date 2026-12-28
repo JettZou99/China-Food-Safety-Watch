@@ -312,6 +312,15 @@ export function validateAll(opts = {}) {
           E('[8 来源] 核实状态为 "官方证实" 时，必须至少包含一条官方来源（type: official），或注明 officialIssuer 的权威媒体转述报道')
         }
       }
+      // 核实状态与时间线一致性：官方环节类型
+      const OFFICIAL_STEPS = ['official_response', 'investigation', 'penalty', 'judicial']
+      const officialSteps = (Array.isArray(e.timeline) ? e.timeline : []).filter((t) => OFFICIAL_STEPS.includes(t?.type))
+      if (e.verificationStatus === 'media_reported' && officialSteps.length > 0) {
+        E('[8 状态] 核实状态为 "媒体报道"（尚未见官方介入），但时间线含官方环节；请改为 official_investigating 或 officially_confirmed')
+      }
+      if (e.verificationStatus === 'official_investigating' && officialSteps.length === 0) {
+        E('[8 状态] 核实状态为 "官方已介入" 时，时间线必须包含至少一个官方环节（官方回应 / 调查 / 处罚 / 司法）')
+      }
       if (e.verificationStatus === 'refuted' && !sources.some((s) => s?.type === 'official')) {
         W('核实状态为 "已辟谣"，建议附上官方辟谣来源')
       }

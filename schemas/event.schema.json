@@ -62,7 +62,7 @@
     },
     "verificationStatus": {
       "type": "string",
-      "enum": ["officially_confirmed", "media_reported", "disputed", "refuted"]
+      "enum": ["officially_confirmed", "official_investigating", "media_reported", "disputed", "refuted"]
     },
     "handlingStatus": {
       "type": "string",
