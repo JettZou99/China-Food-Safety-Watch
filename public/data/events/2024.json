@@ -185,9 +185,28 @@
           "city": null,
           "relation": "affected",
           "sources": [
-            0
+            0,
+            2
           ],
-          "note": "涉事企业之一位于天津"
+          "note": "涉事企业之一位于天津；联合调查组调查地"
+        },
+        {
+          "city": null,
+          "note": "联合调查组调查地",
+          "province": "内蒙古自治区",
+          "relation": "affected",
+          "sources": [
+            2
+          ]
+        },
+        {
+          "city": null,
+          "note": "联合调查组调查地",
+          "province": "陕西省",
+          "relation": "affected",
+          "sources": [
+            2
+          ]
         }
       ]
     },

@@ -82,6 +82,17 @@
       ],
       "relatedEvents": [
         "CFSW-2011-0001"
+      ],
+      "impactAreas": [
+        {
+          "city": null,
+          "note": "农业农村部同时要求河南省组织查处",
+          "province": "河南省",
+          "relation": "affected",
+          "sources": [
+            0
+          ]
+        }
       ]
     }
   ]

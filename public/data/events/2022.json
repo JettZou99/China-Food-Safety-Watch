@@ -90,7 +90,18 @@
           ]
         }
       ],
-      "lastUpdated": "2026-12-25"
+      "lastUpdated": "2026-12-25",
+      "impactAreas": [
+        {
+          "city": null,
+          "note": "国家市场监管总局同时要求河南省调查处理相关酸菜问题",
+          "province": "河南省",
+          "relation": "affected",
+          "sources": [
+            1
+          ]
+        }
+      ]
     }
   ]
 }

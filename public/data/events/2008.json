@@ -41,6 +41,17 @@
           "archiveUrl": null,
           "officialIssuer": "石家庄当地法院；卫生部",
           "note": null
+        },
+        {
+          "type": "news",
+          "title": "China: Hundreds of babies fed tainted milk",
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2008/WORLD/asiapcf/09/13/china.formula/index.html",
+          "publishedDate": "2008-09-13",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "卫生部（据新华社报道）",
+          "note": null
         }
       ],
       "timeline": [
@@ -69,11 +80,30 @@
           ]
         },
         {
+          "date": "2008-09-13",
+          "type": "official_response",
+          "description": "卫生部称此为重大食品安全事故，432名婴儿患肾结石，甘肃一名婴儿死亡",
+          "sources": [
+            1
+          ]
+        },
+        {
           "date": "2009-01-22",
           "type": "judicial",
           "description": "法院一审判决，三人被判死刑（一人缓期执行）",
           "sources": [
             0
+          ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "city": null,
+          "note": "官方通报的首例死亡病例在甘肃",
+          "province": "甘肃省",
+          "relation": "affected",
+          "sources": [
+            1
           ]
         }
       ]

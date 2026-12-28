@@ -41,6 +41,16 @@
           "archiveUrl": null,
           "officialIssuer": "涉案法院（据中国日报、新华社报道）",
           "note": "该报道中涉案地点“Xiangyang city, Henan province”的表述有误（襄阳属湖北省），本条记录未采用该地点"
+        },
+        {
+          "type": "official",
+          "title": "China to launch one-year crackdown on contaminated pig feed",
+          "publisher": "中华人民共和国驻纽约总领事馆（转载新华社）",
+          "url": "https://newyork.china-consulate.gov.cn/eng/xw/201103/t20110329_4695807.htm",
+          "publishedDate": "2011-03-28",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "note": "含河南省政府通报：72人被警方控制，53名公职人员因涉嫌失职被调查"
         }
       ],
       "timeline": [
@@ -58,6 +68,14 @@
           "description": "央视报道生猪检出瘦肉精",
           "sources": [
             0
+          ]
+        },
+        {
+          "date": "2011-03-28",
+          "type": "official_response",
+          "description": "河南省政府通报72人被控制；农业部部署为期一年的专项整治",
+          "sources": [
+            1
           ]
         },
         {
