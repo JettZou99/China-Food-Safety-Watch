@@ -1,5 +1,85 @@
 {
   "schemaVersion": 1,
   "year": 2014,
-  "events": []
+  "events": [
+    {
+      "id": "CFSW-2014-0001",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "台湾地区“馊水油”事件",
+      "date": "2014",
+      "firstReportedDate": "2014-09",
+      "location": {
+        "province": "台湾省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "涉事油品企业总部位于高雄，供货工厂位于屏东"
+      },
+      "category": "edible_oil",
+      "eventTypes": [
+        "counterfeit"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "judicial",
+      "summary": "2014年9月，台湾地区一家油品企业被查出向无证工厂购买243吨回收废油（来自油炸锅、隔油池及皮革加工厂等），混入猪油后销售给食品业者。据台湾地区食品药物管理部门通报，1000多家餐厅、面包店和食品厂使用过问题油品，台湾地区和香港大量糕点、面包、方便面、包子和饺子等产品被下架。台湾地区卫生主管部门负责人因此辞职。",
+      "handling": {
+        "result": "屏东地方法院判处涉事企业董事长和副总经理各20年有期徒刑，供货的无证工厂负责人12年，一名工人8年；企业董事长另被处罚金5000万元新台币。",
+        "rectification": "台湾地区推动修法提高食品安全违法行为的刑期和罚款，并加大对举报人的奖励。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Taiwan food company boss jailed over 'gutter oil' scandal",
+          "publisher": "AFP（经 The Straits Times 转载）",
+          "url": "https://www.straitstimes.com/asia/east-asia/taiwan-food-company-boss-jailed-over-gutter-oil-scandal",
+          "publishedDate": "2015-01",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "屏东地方法院",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2014-09",
+          "type": "exposure",
+          "description": "问题油品被查出，涉事企业负责人被羁押",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2014-09",
+          "type": "follow_up",
+          "description": "台湾地区和香港大量食品下架",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2015-01",
+          "type": "judicial",
+          "description": "屏东地方法院一审判决",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "香港特别行政区",
+          "city": null,
+          "relation": "distribution",
+          "sources": [
+            0
+          ],
+          "note": "大量相关食品在香港下架"
+        }
+      ]
+    }
+  ]
 }

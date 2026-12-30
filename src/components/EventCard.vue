@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { FoodSafetyEvent } from '@/types/event'
-import { formatDate, formatLocation } from '@/data/format'
+import { cardDate, formatLocation } from '@/data/format'
 import { computed } from 'vue'
 import { HANDLING, IMPACT_RELATION } from '@/data/labels'
 import { useDicts } from '@/data/store'
@@ -8,6 +8,7 @@ import VerificationBadge from './VerificationBadge.vue'
 
 const props = defineProps<{ event: FoodSafetyEvent; compact?: boolean }>()
 const { categoryName } = useDicts()
+const dateInfo = computed(() => cardDate(props.event))
 const outside = computed(() => (props.event.impactAreas ?? []).filter((a) => a.province !== props.event.location.province))
 const impactProvinces = computed(() => new Set(outside.value.map((a) => a.province)).size)
 const impactTitle = computed(() => outside.value.map((a) => `${IMPACT_RELATION[a.relation].label}：${a.province}${a.city ? a.city : ''}`).join('\n'))
@@ -18,7 +19,7 @@ const impactTitle = computed(() => outside.value.map((a) => `${IMPACT_RELATION[a
     <div class="top">
       <VerificationBadge :status="event.verificationStatus" />
       <span v-if="event.demo" class="demo-tag">DEMO</span>
-      <span class="date">{{ formatDate(event.date) }}</span>
+      <span class="date" :title="dateInfo.title">{{ dateInfo.text }}</span>
     </div>
     <h3 class="title">{{ event.title }}</h3>
     <div class="meta">

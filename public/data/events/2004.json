@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "year": 2004,
+  "events": [
+    {
+      "id": "CFSW-2004-0001",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "安徽阜阳劣质婴儿奶粉事件",
+      "date": "2004",
+      "firstReportedDate": "2004-04-22",
+      "location": {
+        "province": "安徽省",
+        "city": "阜阳市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": null
+      },
+      "category": "infant_food",
+      "eventTypes": [
+        "counterfeit"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "judicial",
+      "summary": "2004年4月，官方媒体报道安徽阜阳农村地区大量婴儿食用蛋白质等营养成分严重不足的劣质奶粉后严重营养不良，出现头部相对身体异常肿大的症状，据报道至少13名婴儿死亡。初步调查显示，阜阳市场上有45种不合格奶粉，由全国141家工厂生产。国务院总理随后要求彻查并严惩责任人。山东、河南等邻近省份也发现了劣质奶粉和营养不良婴儿。",
+      "handling": {
+        "result": "据阜阳市政府通报，47人因制售劣质奶粉被拘留，其中24人被正式逮捕；当局公开销毁了查获的4425箱假奶粉。",
+        "rectification": "政府承诺向每名死亡婴儿家庭支付1万元，并要求地方政府承担住院患儿医疗费用。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China 'fake milk' scandal deepens",
+          "publisher": "BBC News（Wayback Machine 存档）",
+          "url": "https://web.archive.org/web/20080921103823/http:/news.bbc.co.uk/2/hi/asia-pacific/3648583.stm",
+          "publishedDate": "2004-04",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "新华社",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "Arrests In Fake Baby Formula Case",
+          "publisher": "AP（经 CBS News 转载）",
+          "url": "https://www.cbsnews.com/news/arrests-in-fake-baby-formula-case/",
+          "publishedDate": "2004-05-10",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "阜阳市人民政府",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2004-04-22",
+          "type": "exposure",
+          "description": "官方媒体首次公开报道",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2004-04-23",
+          "type": "official_response",
+          "description": "国务院总理要求彻查并严惩责任人",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2004-05-09",
+          "type": "judicial",
+          "description": "阜阳市政府通报47人被拘留、24人被逮捕",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "山东省",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            0,
+            1
+          ],
+          "note": "据央视报道当地也发现劣质奶粉和营养不良婴儿"
+        },
+        {
+          "province": "河南省",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            1
+          ],
+          "note": "据央视报道当地也发现劣质奶粉和营养不良婴儿"
+        }
+      ]
+    }
+  ]
+}

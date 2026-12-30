@@ -1,5 +1,202 @@
 {
   "schemaVersion": 1,
   "year": 2007,
-  "events": []
+  "events": [
+    {
+      "id": "CFSW-2007-0001",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "江苏徐州出口小麦蛋白含三聚氰胺事件",
+      "date": "2007",
+      "firstReportedDate": "2007-03",
+      "location": {
+        "province": "江苏省",
+        "city": "徐州市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "出口企业所在地；问题产品出口美国用于生产宠物食品"
+      },
+      "category": "food_additives",
+      "eventTypes": [
+        "illegal_addition"
+      ],
+      "verificationStatus": "official_investigating",
+      "handlingStatus": "under_investigation",
+      "summary": "2007年3月，美国食品药品监督管理局认定，美国大量猫狗死亡与宠物食品中的三聚氰胺有关，问题小麦蛋白来自江苏徐州一家企业，并禁止从该企业进口小麦蛋白。美国召回了100多个品牌的宠物食品。2007年4月，国家质检总局表示正在调查，并在全国开展小麦蛋白抽检。",
+      "handling": {
+        "result": null,
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China Probes Link To Pet Food Deaths",
+          "publisher": "AP（经 CBS News 转载）",
+          "url": "https://www.cbsnews.com/news/china-probes-link-to-pet-food-deaths/",
+          "publishedDate": "2007-04-05",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国家质量监督检验检疫总局",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2007-03",
+          "type": "exposure",
+          "description": "美国 FDA 将宠物死亡与徐州企业出口的小麦蛋白联系起来",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2007-04-05",
+          "type": "investigation",
+          "description": "国家质检总局表示正在调查并开展全国抽检",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CFSW-2007-0002",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "北京“纸馅包子”虚假新闻事件",
+      "date": "2007-07",
+      "firstReportedDate": "2007-07-08",
+      "location": {
+        "province": "北京市",
+        "city": "北京市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": null
+      },
+      "category": "snacks_bakery",
+      "eventTypes": [
+        "other"
+      ],
+      "verificationStatus": "refuted",
+      "handlingStatus": "closed",
+      "summary": "2007年7月，北京电视台播出一则暗访报道，称有摊贩用火碱浸泡的纸箱掺入肉馅制作包子，经央视转播后引起全国关注。北京电视台随后道歉，承认该报道系临时聘用人员策划编造。法院查明，此人雇用4名外来务工人员按其要求制作包子并拍摄。",
+      "handling": {
+        "result": "2007年8月，北京一家法院判处造假者有期徒刑一年并处罚金。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China jails fake buns reporter",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2007/8/13/china-jails-fake-buns-reporter",
+          "publishedDate": "2007-08-13",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "北京当地法院（据新华社报道）",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2007-07-08",
+          "type": "exposure",
+          "description": "北京电视台播出“纸馅包子”报道",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2007-07",
+          "type": "official_response",
+          "description": "北京电视台道歉，承认报道系编造",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2007-08-12",
+          "type": "judicial",
+          "description": "造假者被判处有期徒刑一年",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CFSW-2007-0003",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "河北企业出口冷冻饺子遭投毒事件",
+      "date": "2007",
+      "firstReportedDate": "2008-01",
+      "location": {
+        "province": "河北省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "涉事食品企业位于河北；产品出口日本"
+      },
+      "category": "grain",
+      "eventTypes": [
+        "poisoning"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "judicial",
+      "summary": "2008年1月，日本至少10人食用河北一家食品企业出口的冷冻饺子后中毒，其中一名5岁女孩病情较重，饺子中检出剧毒农药甲胺磷，事件一度影响中日关系。经调查，该企业一名员工因不满工资待遇和同事关系，用注射器向冷冻饺子中注入农药。该员工于2010年被逮捕。",
+      "handling": {
+        "result": "2014年1月，河北省石家庄市中级人民法院以投放危险物质罪判处该员工无期徒刑。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China-Japan poisoned dumplings: Chinese man jailed",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.com/news/world-asia-china-25805306",
+          "publishedDate": "2014-01-20",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "石家庄市中级人民法院（据新华社报道）",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2008-01",
+          "type": "exposure",
+          "description": "日本至少10人食用涉事饺子后中毒",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2010",
+          "type": "judicial",
+          "description": "涉案员工被逮捕并被起诉",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2014-01-20",
+          "type": "judicial",
+          "description": "石家庄市中级人民法院判处无期徒刑",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
 }

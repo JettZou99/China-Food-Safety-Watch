@@ -240,6 +240,85 @@
           "note": "河北福喜同案被判处罚金"
         }
       ]
+    },
+    {
+      "id": "CFSW-2013-0004",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "黄浦江上游大量死猪漂浮事件",
+      "date": "2013-03",
+      "firstReportedDate": "2013-03-08",
+      "location": {
+        "province": "浙江省",
+        "city": "嘉兴市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "据猪耳标显示死猪来自嘉兴；死猪漂浮于上海黄浦江"
+      },
+      "category": "meat",
+      "eventTypes": [
+        "hygiene"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "unknown",
+      "summary": "2013年3月，上海黄浦江一周内打捞出约6000头死猪，耳标显示来自上游的浙江嘉兴。嘉兴市政府称，当年年初全市约7万头猪因饲养方式粗放和极端天气死亡，并有养殖场承认向河中抛弃死猪。农业部门在死猪样本中检出猪圆环病毒，该病毒不感染人。黄浦江是上海的主要饮用水源之一，事件引发对水质和病死猪流入市场的担忧。同周，浙江一家法院对46名销售病死猪肉者判处刑罚。",
+      "handling": {
+        "result": null,
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Chinese farm says it dumped dead pigs in river",
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2013/03/13/world/asia/pigs-china-river",
+          "publishedDate": "2013-03-13",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "嘉兴市人民政府；农业部（据新华社报道）",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2013-03-08",
+          "type": "exposure",
+          "description": "黄浦江开始发现大量漂浮死猪",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2013-03-12",
+          "type": "official_response",
+          "description": "农业部副部长称尚无重大动物疫情证据",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2013-03-13",
+          "type": "investigation",
+          "description": "嘉兴一养殖场承认抛弃死猪",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "上海市",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            0
+          ],
+          "note": "死猪漂浮于黄浦江，涉及饮用水源地"
+        }
+      ]
     }
   ]
 }

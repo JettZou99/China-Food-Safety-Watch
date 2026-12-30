@@ -107,6 +107,86 @@
           ]
         }
       ]
+    },
+    {
+      "id": "CFSW-2008-0002",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "辽宁大连企业鸡蛋检出三聚氰胺事件",
+      "date": "2008-10",
+      "firstReportedDate": "2008-10",
+      "location": {
+        "province": "辽宁省",
+        "city": "大连市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": null
+      },
+      "category": "eggs",
+      "eventTypes": [
+        "illegal_addition"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "under_investigation",
+      "summary": "2008年10月，香港特区食品安全部门在大连一家蛋品企业出口的鸡蛋中检出超标三聚氰胺。大连市政府初步调查认为，问题源于受污染的鸡饲料，并表示将严惩责任人。该企业向香港消费者道歉，并在全国召回涉嫌鸡蛋；部分零售商下架了相关产品。",
+      "handling": {
+        "result": "企业启动全国召回；大连市政府表示将严惩责任人。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China investigates tainted eggs",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2008/10/29/china-investigates-tainted-eggs",
+          "publishedDate": "2008-10-29",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "大连市人民政府（据新华社报道）",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2008-10",
+          "type": "exposure",
+          "description": "香港在出口鸡蛋中检出超标三聚氰胺",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2008-10",
+          "type": "official_response",
+          "description": "大连市政府称问题源于受污染饲料，将严惩责任人",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "香港特别行政区",
+          "city": null,
+          "relation": "distribution",
+          "sources": [
+            0
+          ],
+          "note": "问题鸡蛋在香港被检出"
+        },
+        {
+          "province": "广东省",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            0
+          ],
+          "note": "据报道当地主要零售商停售涉嫌鸡蛋"
+        }
+      ]
     }
   ]
 }

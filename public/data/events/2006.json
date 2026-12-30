@@ -143,6 +143,77 @@
           "note": "问题鸭蛋在北京被禁售下架"
         }
       ]
+    },
+    {
+      "id": "CFSW-2006-0003",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "多宝鱼违规使用禁用药物残留事件",
+      "date": "2006-11",
+      "firstReportedDate": "2006-11-17",
+      "location": {
+        "province": "山东省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "多宝鱼主产区；问题由上海市食药监局抽检发现"
+      },
+      "category": "aquatic",
+      "eventTypes": [
+        "agro_residue"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "rectifying",
+      "summary": "2006年11月，上海市食品药品监督管理局通报，在抽检的30份多宝鱼样品中检出硝基呋喃类代谢物、氯霉素等残留超标，这些禁用药物具有致癌性。上海的水产市场、商场和酒店随后停售多宝鱼。作为多宝鱼主产区的山东省随即禁止销售药残超标的多宝鱼，要求养殖户禁用违禁药物，并加强养殖、运输、储存和销售各环节的检查。",
+      "handling": {
+        "result": "山东禁售药残超标多宝鱼，上海停售多宝鱼。",
+        "rectification": "山东要求追查问题鱼流向，加强养殖、运输、储存、销售环节检查。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "E. China province bans sales of contaminated fish",
+          "publisher": "The Fish Site（转载东方网）",
+          "url": "https://thefishsite.com/articles/e-china-province-bans-sales-of-contaminated-fish",
+          "publishedDate": "2006-11-20",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "上海市食品药品监督管理局；山东省有关部门",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2006-11-17",
+          "type": "official_response",
+          "description": "上海市食药监局通报30份样品药物残留超标",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2006-11-20",
+          "type": "rectification",
+          "description": "山东省禁止销售药残超标多宝鱼",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "上海市",
+          "city": null,
+          "relation": "distribution",
+          "sources": [
+            0
+          ],
+          "note": "抽检发现地，市场停售"
+        }
+      ]
     }
   ]
 }

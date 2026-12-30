@@ -2,18 +2,76 @@
   "schemaVersion": 1,
   "dataset": "official",
   "lastUpdated": "2026-12-25",
-  "totalEvents": 27,
+  "totalEvents": 49,
   "years": [
+    {
+      "year": 2000,
+      "file": "events/2000.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2001,
+      "file": "events/2001.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2002,
+      "file": "events/2002.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2003,
+      "file": "events/2003.json",
+      "count": 0,
+      "lastUpdated": null,
+      "provinces": {},
+      "categories": {}
+    },
+    {
+      "year": 2004,
+      "file": "events/2004.json",
+      "count": 1,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "安徽省": 1
+      },
+      "categories": {
+        "infant_food": 1
+      }
+    },
+    {
+      "year": 2005,
+      "file": "events/2005.json",
+      "count": 1,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "广东省": 1
+      },
+      "categories": {
+        "condiments": 1
+      }
+    },
     {
       "year": 2006,
       "file": "events/2006.json",
-      "count": 2,
+      "count": 3,
       "lastUpdated": "2026-12-25",
       "provinces": {
         "北京市": 1,
+        "山东省": 1,
         "河北省": 1
       },
       "categories": {
+        "aquatic": 1,
         "catering": 1,
         "eggs": 1
       }
@@ -21,20 +79,30 @@
     {
       "year": 2007,
       "file": "events/2007.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 3,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "北京市": 1,
+        "江苏省": 1,
+        "河北省": 1
+      },
+      "categories": {
+        "food_additives": 1,
+        "grain": 1,
+        "snacks_bakery": 1
+      }
     },
     {
       "year": 2008,
       "file": "events/2008.json",
-      "count": 1,
+      "count": 2,
       "lastUpdated": "2026-12-25",
       "provinces": {
-        "河北省": 1
+        "河北省": 1,
+        "辽宁省": 1
       },
       "categories": {
+        "eggs": 1,
         "infant_food": 1
       }
     },
@@ -55,69 +123,88 @@
     {
       "year": 2010,
       "file": "events/2010.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 1,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "海南省": 1
+      },
+      "categories": {
+        "vegetables_fruits": 1
+      }
     },
     {
       "year": 2011,
       "file": "events/2011.json",
-      "count": 3,
+      "count": 5,
       "lastUpdated": "2026-12-25",
       "provinces": {
         "上海市": 1,
+        "四川省": 1,
         "河南省": 1,
-        "甘肃省": 1
+        "甘肃省": 1,
+        "重庆市": 1
       },
       "categories": {
-        "dairy": 1,
-        "grain": 1,
-        "meat": 1
-      }
-    },
-    {
-      "year": 2012,
-      "file": "events/2012.json",
-      "count": 1,
-      "lastUpdated": "2026-12-25",
-      "provinces": {
-        "湖南省": 1
-      },
-      "categories": {
-        "alcohol": 1
-      }
-    },
-    {
-      "year": 2013,
-      "file": "events/2013.json",
-      "count": 3,
-      "lastUpdated": "2026-12-25",
-      "provinces": {
-        "上海市": 1,
-        "广东省": 1,
-        "江苏省": 1
-      },
-      "categories": {
+        "dairy": 2,
         "grain": 1,
         "meat": 2
       }
     },
     {
+      "year": 2012,
+      "file": "events/2012.json",
+      "count": 2,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "山东省": 1,
+        "湖南省": 1
+      },
+      "categories": {
+        "alcohol": 1,
+        "meat": 1
+      }
+    },
+    {
+      "year": 2013,
+      "file": "events/2013.json",
+      "count": 4,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "上海市": 1,
+        "广东省": 1,
+        "江苏省": 1,
+        "浙江省": 1
+      },
+      "categories": {
+        "grain": 1,
+        "meat": 3
+      }
+    },
+    {
       "year": 2014,
       "file": "events/2014.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 1,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "台湾省": 1
+      },
+      "categories": {
+        "edible_oil": 1
+      }
     },
     {
       "year": 2015,
       "file": "events/2015.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 2,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "湖南省": 1,
+        "陕西省": 1
+      },
+      "categories": {
+        "infant_food": 1,
+        "meat": 1
+      }
     },
     {
       "year": 2016,
@@ -134,10 +221,16 @@
     {
       "year": 2017,
       "file": "events/2017.json",
-      "count": 0,
-      "lastUpdated": null,
-      "provinces": {},
-      "categories": {}
+      "count": 2,
+      "lastUpdated": "2026-12-25",
+      "provinces": {
+        "天津市": 1,
+        "广东省": 1
+      },
+      "categories": {
+        "alcohol": 1,
+        "condiments": 1
+      }
     },
     {
       "year": 2018,
@@ -154,24 +247,30 @@
     {
       "year": 2019,
       "file": "events/2019.json",
-      "count": 1,
+      "count": 3,
       "lastUpdated": "2026-12-25",
       "provinces": {
-        "四川省": 1
+        "云南省": 1,
+        "四川省": 1,
+        "河南省": 1
       },
       "categories": {
-        "catering": 1
+        "alcohol": 1,
+        "catering": 1,
+        "snacks_bakery": 1
       }
     },
     {
       "year": 2020,
       "file": "events/2020.json",
-      "count": 1,
+      "count": 2,
       "lastUpdated": "2026-12-25",
       "provinces": {
+        "广西壮族自治区": 1,
         "黑龙江省": 1
       },
       "categories": {
+        "condiments": 1,
         "grain": 1
       }
     },
@@ -202,14 +301,16 @@
     {
       "year": 2023,
       "file": "events/2023.json",
-      "count": 2,
+      "count": 3,
       "lastUpdated": "2026-12-25",
       "provinces": {
+        "安徽省": 1,
         "江西省": 1,
         "河北省": 1
       },
       "categories": {
-        "catering": 2
+        "catering": 2,
+        "grain": 1
       }
     },
     {
@@ -231,13 +332,15 @@
     {
       "year": 2025,
       "file": "events/2025.json",
-      "count": 1,
+      "count": 2,
       "lastUpdated": "2026-12-25",
       "provinces": {
+        "四川省": 1,
         "江苏省": 1
       },
       "categories": {
-        "aquatic": 1
+        "aquatic": 1,
+        "meat": 1
       }
     },
     {

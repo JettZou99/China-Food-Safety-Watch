@@ -80,6 +80,77 @@
           ]
         }
       ]
+    },
+    {
+      "id": "CFSW-2012-0002",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "快餐企业鸡肉原料抗生素超标事件",
+      "date": "2012-12",
+      "firstReportedDate": "2012-12-18",
+      "location": {
+        "province": "山东省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "涉事禽肉供应商位于山东；检测与调查由上海市食品安全部门进行"
+      },
+      "category": "meat",
+      "eventTypes": [
+        "agro_residue"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "under_investigation",
+      "summary": "2012年12月，央视报道山东一家大型禽肉企业的部分养殖户违规使用抗病毒药物和激素喂养肉鸡，相关鸡肉供应给快餐连锁企业。上海市食品安全办公室随后调查发现，该企业2010年和2011年供应的19批次鸡肉原料中有8批次抗生素超标。快餐企业宣布停止从两家涉事供应商采购。",
+      "handling": {
+        "result": "两家涉事供应商接受政府调查；快餐企业停止采购。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Yum! moves to deflect chicken antibiotic scandal",
+          "publisher": "FoodNavigator-Asia",
+          "url": "https://www.foodnavigator.com/Article/2013/01/10/Yum!-moves-to-deflect-KFC-China-chicken-antibiotic-scandal/",
+          "publishedDate": "2013-01-10",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "上海市食品安全委员会办公室",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2012-12-18",
+          "type": "exposure",
+          "description": "央视报道肉鸡养殖违规用药",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2012-12",
+          "type": "investigation",
+          "description": "上海市食安办通报8批次鸡肉原料抗生素超标",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "上海市",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            0
+          ],
+          "note": "检测与调查地"
+        }
+      ]
     }
   ]
 }

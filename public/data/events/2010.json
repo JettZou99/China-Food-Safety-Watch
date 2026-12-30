@@ -1,5 +1,95 @@
 {
   "schemaVersion": 1,
   "year": 2010,
-  "events": []
+  "events": [
+    {
+      "id": "CFSW-2010-0001",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "海南豇豆检出禁用农药水胺硫磷事件",
+      "date": "2010-02",
+      "firstReportedDate": "2010-02",
+      "location": {
+        "province": "海南省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "问题豇豆产地；在湖北武汉首先检出"
+      },
+      "category": "vegetables_fruits",
+      "eventTypes": [
+        "agro_residue"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "rectifying",
+      "summary": "2010年2月，湖北武汉在约3.5吨海南产豇豆中检出高毒农药水胺硫磷，该农药禁止用于果蔬。武汉销毁了全部问题豇豆，并禁止海南豇豆进入本市市场。广东、安徽等地的市场抽检也检出了这种农药，各地随后对海南豇豆开展检测。海南省宣布加强对豇豆生产基地和收购站点的监测。",
+      "handling": {
+        "result": "武汉销毁约3.5吨问题豇豆并暂停海南豇豆进入本市市场。",
+        "rectification": "海南省对全部豇豆生产基地和收购站点加强监测。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Hainan to boost safety, monitoring after toxic cowpeas discovered",
+          "publisher": "新华社（经央视国际转载）",
+          "url": "https://english.cctv.com/20100225/110664.shtml",
+          "publishedDate": "2010-02-25",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "海南省有关部门；武汉市有关部门",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2010-02",
+          "type": "investigation",
+          "description": "武汉检出约3.5吨海南豇豆含水胺硫磷并全部销毁",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2010-02-25",
+          "type": "rectification",
+          "description": "海南省宣布加强豇豆生产和收购环节监测",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "湖北省",
+          "city": "武汉市",
+          "relation": "distribution",
+          "sources": [
+            0
+          ],
+          "note": "首先检出并销毁问题豇豆"
+        },
+        {
+          "province": "广东省",
+          "city": null,
+          "relation": "distribution",
+          "sources": [
+            0
+          ],
+          "note": "市场抽检检出"
+        },
+        {
+          "province": "安徽省",
+          "city": null,
+          "relation": "distribution",
+          "sources": [
+            0
+          ],
+          "note": "市场抽检检出"
+        }
+      ]
+    }
+  ]
 }

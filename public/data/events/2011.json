@@ -250,6 +250,145 @@
       "notDuplicateOf": [
         "CFSW-2011-0002"
       ]
+    },
+    {
+      "id": "CFSW-2011-0004",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "重庆超市普通猪肉冒充绿色猪肉销售事件",
+      "date": "2011",
+      "firstReportedDate": "2011-10",
+      "location": {
+        "province": "重庆市",
+        "city": "重庆市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": null
+      },
+      "category": "meat",
+      "eventTypes": [
+        "false_labeling"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "penalized",
+      "summary": "2011年10月，重庆市政府通报，一家外资连锁超市将普通猪肉标注为绿色（有机）猪肉销售，涉及猪肉63547公斤，时间跨度约两年，属虚假宣传。该企业道歉，并派工作组配合调查。",
+      "handling": {
+        "result": "13家门店被责令停业15天，部分员工被重庆市公安局拘留。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Wal-Mart's pork probed in China",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.co.uk/news/business-15245029",
+          "publishedDate": "2011-10-10",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "重庆市人民政府（据新华社报道）",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2011-10",
+          "type": "official_response",
+          "description": "重庆市政府通报虚假标注问题",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2011-10",
+          "type": "penalty",
+          "description": "13家门店停业15天，部分员工被拘留",
+          "sources": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CFSW-2011-0005",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "四川一乳企批次产品黄曲霉毒素M1超标事件",
+      "date": "2011-10-18",
+      "firstReportedDate": "2011-12-24",
+      "location": {
+        "province": "四川省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "涉事批次在四川一家乳企工厂生产"
+      },
+      "category": "dairy",
+      "eventTypes": [
+        "microbial"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "closed",
+      "summary": "2011年12月，国家质检总局在全国液态乳产品抽检中发现，一家大型乳企在四川工厂生产的一批盒装牛奶黄曲霉毒素M1超过国家限量。该物质具有致癌性。据新华社报道，毒素来自奶牛食用的受污染饲料。企业称该批产品仍在库房中、未流入市场，已全部封存销毁，并向消费者道歉。",
+      "handling": {
+        "result": "涉事批次产品被封存销毁。",
+        "rectification": "企业承诺加强质量控制。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Tainted milk product scare causes outrage in China",
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2011/12/27/world/asia/china-tainted-milk/",
+          "publishedDate": "2011-12-27",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国家质量监督检验检疫总局",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "China's Mengniu Says Excessive Carcinogen Found in Milk",
+          "publisher": "Reuters（经 Medical Daily 转载）",
+          "url": "https://www.medicaldaily.com/chinas-mengniu-says-excessive-carcinogen-found-milk-239158",
+          "publishedDate": "2011-12",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": null,
+          "note": "用于确认生产地为四川；该报道中“超标140倍”的表述与其他报道不一致，本条记录未采用"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2011-10-18",
+          "type": "occurrence",
+          "description": "涉事批次牛奶生产（据质检总局报告）",
+          "sources": [
+            1
+          ]
+        },
+        {
+          "date": "2011-12-24",
+          "type": "official_response",
+          "description": "国家质检总局抽检发现黄曲霉毒素M1超标",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2011-12-25",
+          "type": "follow_up",
+          "description": "企业声明已销毁涉事产品并道歉",
+          "sources": [
+            0
+          ]
+        }
+      ]
     }
   ]
 }

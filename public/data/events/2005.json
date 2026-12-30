@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "year": 2005,
+  "events": [
+    {
+      "id": "CFSW-2005-0001",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "食品中违法使用苏丹红Ⅰ号事件",
+      "date": "2005-03",
+      "firstReportedDate": "2005-03",
+      "location": {
+        "province": "广东省",
+        "city": "广州市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "最先在广州一家调味品企业的产品中检出；随后在一家快餐连锁企业全国门店的部分产品中检出"
+      },
+      "category": "condiments",
+      "eventTypes": [
+        "illegal_addition"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "unknown",
+      "summary": "2005年3月，英国大规模召回含苏丹红Ⅰ号的食品后，中国加强了相关检查。国家质检总局在广州一家调味品企业生产的辣椒酱中检出这种工业染料，责令企业立即召回涉嫌产品并禁止销售，广东省对辣椒和酱料类产品开展全省检查。随后，一家快餐连锁企业在部分门店的鸡翅和鸡腿堡调料中检出苏丹红Ⅰ号，宣布在全国1000多家门店停售相关产品，并调查原料供应商。",
+      "handling": {
+        "result": "涉事调味品企业被责令召回全部涉嫌产品；快餐连锁企业全国停售相关产品。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Heinz recalls cancer-causing products",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2005/3/7/heinz-recalls-cancer-causing-products",
+          "publishedDate": "2005-03-07",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国家质量监督检验检疫总局（据中国日报报道）",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "Asian food safety bodies scrutinise system post-sudan 1",
+          "publisher": "FoodNavigator",
+          "url": "https://www.foodnavigator.com/Article/2005/03/22/Asian-food-safety-bodies-scrutinise-system-post-sudan-1/",
+          "publishedDate": "2005-03-22",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": null,
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2005-03",
+          "type": "official_response",
+          "description": "质检总局责令调味品企业召回并禁售涉嫌产品",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2005-03",
+          "type": "investigation",
+          "description": "广东对辣椒及酱料类产品开展全省检查",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2005-03",
+          "type": "follow_up",
+          "description": "快餐连锁企业在全国门店停售两款含苏丹红Ⅰ号调料的产品",
+          "sources": [
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

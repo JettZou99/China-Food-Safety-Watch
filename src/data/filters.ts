@@ -1,5 +1,6 @@
 import type { EventFilter, FoodSafetyEvent } from '@/types/event'
 import { SEVERITY_ORDER } from './labels'
+import { referenceDate } from './format'
 
 export function matchEvent(e: FoodSafetyEvent, f: EventFilter): boolean {
   if (f.province && e.location.province !== f.province) return false
@@ -43,7 +44,13 @@ export const SORT_OPTIONS: { value: SortKey; label: string }[] = [
 
 export function sortEvents(list: FoodSafetyEvent[], key: SortKey): FoodSafetyEvent[] {
   const arr = [...list]
-  const byDate = (a: FoodSafetyEvent, b: FoodSafetyEvent) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.id < b.id ? -1 : 1)
+  // 按参考日期排序：只有年份的事件使用同年的首次报道日期，避免排在同年所有精确日期事件之后
+  const refKey = (e: FoodSafetyEvent) => referenceDate(e).date
+  const byDate = (a: FoodSafetyEvent, b: FoodSafetyEvent) => {
+    const ka = refKey(a)
+    const kb = refKey(b)
+    return ka < kb ? -1 : ka > kb ? 1 : a.id < b.id ? -1 : 1
+  }
   switch (key) {
     case 'date_asc':
       return arr.sort(byDate)

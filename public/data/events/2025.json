@@ -80,6 +80,106 @@
         }
       ],
       "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "CFSW-2025-0002",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "川渝部分企业用过氧化氢浸泡鸡爪事件",
+      "date": "2025-05",
+      "firstReportedDate": "2026-03-15",
+      "location": {
+        "province": "四川省",
+        "city": "成都市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "涉事企业位于成都和重庆"
+      },
+      "category": "meat",
+      "eventTypes": [
+        "illegal_addition",
+        "hygiene"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "under_investigation",
+      "summary": "2026年3月15日央视“3·15”晚会曝光，成都和重庆部分鸡爪加工企业违规用过氧化氢浸泡鸡爪漂白，部分车间卫生条件恶劣。国家规定鸡爪加工中不得使用过氧化氢。国家市场监管总局在晚会前已接到调查材料，联合其他部门突击检查涉事企业及上游供应商，在成都一家企业查获27桶过氧化氢，并在浸泡水和半成品、成品中检出过氧化氢。企业员工承认自2025年5月起共采购5242桶过氧化氢。",
+      "handling": {
+        "result": "成都三家涉事企业被责令停产，相关产品和原料被全部封存；重庆对涉事企业立案调查并查扣产品。",
+        "rectification": "四川省市场监管局宣布在全省开展食品生产加工专项整治。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China gala exposes chicken feet bleaching with hydrogen peroxide",
+          "publisher": "China Daily（中国日报）",
+          "url": "https://global.chinadaily.com.cn/a/202603/15/WS69b6bca8a310d6866eb3de98.html",
+          "publishedDate": "2026-03-15",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国家市场监督管理总局；四川省市场监督管理局",
+          "note": null
+        },
+        {
+          "type": "news",
+          "title": "Chinese Watchdogs Vow to Crack Down on Consumer Rights Breaches Exposed by CCTV",
+          "publisher": "Yicai Global（第一财经）",
+          "url": "https://www.yicaiglobal.com/news/chinese-regulators-act-quickly-to-crack-down-on-violations-exposed-by-cctv-consumer-rights-show",
+          "publishedDate": "2026-03-16",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "成都、重庆有关部门",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-05",
+          "type": "occurrence",
+          "description": "涉事企业开始大量采购过氧化氢（据员工供述）",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2026-03",
+          "type": "investigation",
+          "description": "国家市场监管总局联合多部门突击检查涉事企业",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2026-03-15",
+          "type": "exposure",
+          "description": "央视“3·15”晚会曝光",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2026-03-15",
+          "type": "penalty",
+          "description": "成都涉事企业停产并封存产品，重庆立案调查",
+          "sources": [
+            1
+          ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "重庆市",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            0,
+            1
+          ],
+          "note": "另一家涉事企业所在地"
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,148 @@
 {
   "schemaVersion": 1,
   "year": 2017,
-  "events": []
+  "events": [
+    {
+      "id": "CFSW-2017-0001",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "天津静海假冒品牌调味品制假窝点事件",
+      "date": "2017",
+      "firstReportedDate": "2017-01-16",
+      "location": {
+        "province": "天津市",
+        "city": "天津市",
+        "district": "静海区",
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "district",
+        "note": "据报道制假窝点集中在静海区独流镇"
+      },
+      "category": "condiments",
+      "eventTypes": [
+        "counterfeit",
+        "additive_misuse"
+      ],
+      "verificationStatus": "official_investigating",
+      "handlingStatus": "under_investigation",
+      "summary": "2017年1月，《新京报》报道天津静海一个村镇长期存在大量制假窝点，用工业盐、自来水和回收的香料下脚料生产调味品、酱料和鸡精等，贴上国内外知名品牌商标后销往全国，持续十多年。国家食品药品监督管理总局表示将彻底整治假冒调味品问题，并及时公布调查结果；多家被仿冒品牌表示配合调查。",
+      "handling": {
+        "result": null,
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China probes 'fake seasoning producing hub' near Tianjin",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.com/news/world-asia-china-38646614",
+          "publishedDate": "2017-01-17",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国家食品药品监督管理总局",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2017-01-16",
+          "type": "exposure",
+          "description": "《新京报》报道天津静海制假窝点",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2017-01",
+          "type": "official_response",
+          "description": "国家食药监总局表示将彻底整治并公布调查结果",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "nationwide": true
+    },
+    {
+      "id": "CFSW-2017-0002",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "广东河源酒吧假冒洋酒甲醇中毒事件",
+      "date": "2017-11",
+      "firstReportedDate": "2017-11-25",
+      "location": {
+        "province": "广东省",
+        "city": "河源市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": null
+      },
+      "category": "alcohol",
+      "eventTypes": [
+        "counterfeit",
+        "poisoning"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "under_investigation",
+      "summary": "2017年11月，22人在广东河源一家酒吧饮酒后出现呕吐、视力障碍和头晕等症状并住院，部分人昏迷，4人需重症监护。广东省食品药品监督管理局通报，酒吧内两种无法提供进货凭证的风味威士忌检出甲醇；酒瓶标注的山东生产企业称从未生产过这些产品。国家食药监总局随即禁售这两个品牌，称含甲醇的假冒产品已销往多个省份的酒吧等场所。",
+      "handling": {
+        "result": "酒吧经理和酒水供应商等4人被河源警方拘留；海南文昌一家酒吧查获同品牌假酒553瓶。",
+        "rectification": "国家食药监总局要求各地调查，将违法销售者移送公安机关。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Counterfeit Whiskey Poisons 22 at Guangdong Bar",
+          "publisher": "Sixth Tone（第六声）",
+          "url": "https://www.sixthtone.com/news/1001251",
+          "publishedDate": "2017-11-27",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "广东省食品药品监督管理局；国家食品药品监督管理总局",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2017-11",
+          "type": "occurrence",
+          "description": "22人在酒吧饮酒后甲醇中毒住院",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2017-11-25",
+          "type": "official_response",
+          "description": "广东省食药监局通报；国家食药监总局禁售两个品牌",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2017-11-25",
+          "type": "investigation",
+          "description": "河源警方拘留4名涉案人员",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "海南省",
+          "city": "文昌市",
+          "relation": "distribution",
+          "sources": [
+            0
+          ],
+          "note": "一家酒吧查获同品牌假酒"
+        }
+      ]
+    }
+  ]
 }

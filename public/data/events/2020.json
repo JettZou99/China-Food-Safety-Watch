@@ -70,6 +70,50 @@
           ]
         }
       ]
+    },
+    {
+      "id": "CFSW-2020-0002",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "广西南宁八角硫磺熏蒸问题",
+      "date": "2020",
+      "firstReportedDate": "2020-09",
+      "location": {
+        "province": "广西壮族自治区",
+        "city": "南宁市",
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "city",
+        "note": "南宁三塘镇八角市场"
+      },
+      "category": "condiments",
+      "eventTypes": [
+        "additive_misuse"
+      ],
+      "verificationStatus": "media_reported",
+      "handlingStatus": "unknown",
+      "summary": "2020年9月，《新京报》调查报道称，广西南宁一个大型八角市场的多数商户用硫磺熏蒸八角以缩短工期、降低成本，批发商采购后销往全国的餐馆和食堂。据报道，熏蒸八角的二氧化硫含量超过国家标准16倍。",
+      "handling": {
+        "result": null,
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "There's sulfur in your star anise!",
+          "publisher": "China Daily（中国日报评论）",
+          "url": "https://www.chinadaily.com.cn/a/202009/25/WS5f6d2b42a31024ad0ba7bb51.html",
+          "publishedDate": "2020-09-25",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": null,
+          "note": "中国日报评论文章，转述《新京报》调查报道"
+        }
+      ],
+      "timeline": [],
+      "nationwide": true
     }
   ]
 }

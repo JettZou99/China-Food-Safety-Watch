@@ -89,6 +89,146 @@
           ]
         }
       ]
+    },
+    {
+      "id": "CFSW-2019-0002",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "河南、湖南部分辣条生产企业卫生问题",
+      "date": "2019-03",
+      "firstReportedDate": "2019-03-15",
+      "location": {
+        "province": "河南省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "涉事工厂位于河南和湖南"
+      },
+      "category": "snacks_bakery",
+      "eventTypes": [
+        "hygiene"
+      ],
+      "verificationStatus": "official_investigating",
+      "handlingStatus": "rectifying",
+      "summary": "2019年3月15日央视“3·15”晚会曝光河南、湖南部分辣条生产工厂卫生条件恶劣，存在使用不洁容器盛放原料、面团在地上拖行等问题。国家市场监管总局当天要求两省关停涉事工厂、下架相关产品，并要求各省检查辣条生产和销售情况。青海、甘肃随后在全省禁止在校园周边销售辣条。",
+      "handling": {
+        "result": "涉事工厂被要求关停，产品下架。",
+        "rectification": "多地禁止在学校周边销售辣条。"
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "After Damning Exposé, Provinces Ban Sale of Spicy Snack Near Schools",
+          "publisher": "Sixth Tone（第六声）",
+          "url": "https://www.sixthtone.com/news/1003731",
+          "publishedDate": "2019-03-21",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国家市场监督管理总局",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2019-03-15",
+          "type": "exposure",
+          "description": "央视“3·15”晚会曝光辣条生产卫生问题",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2019-03-15",
+          "type": "official_response",
+          "description": "国家市场监管总局要求关停涉事工厂、下架产品",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2019-03-19",
+          "type": "rectification",
+          "description": "青海、甘肃禁止在校园周边销售辣条",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "impactAreas": [
+        {
+          "province": "湖南省",
+          "city": null,
+          "relation": "affected",
+          "sources": [
+            0
+          ],
+          "note": "部分涉事工厂所在地"
+        }
+      ]
+    },
+    {
+      "id": "CFSW-2019-0003",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "云南勐海婚宴饮用工业酒精勾兑酒中毒事件",
+      "date": "2019-11",
+      "firstReportedDate": "2019-11",
+      "location": {
+        "province": "云南省",
+        "city": "西双版纳傣族自治州",
+        "district": "勐海县",
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "district",
+        "note": null
+      },
+      "category": "alcohol",
+      "eventTypes": [
+        "poisoning",
+        "counterfeit"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "unknown",
+      "summary": "2019年11月，云南勐海县一个村子举办婚宴，宾客饮用了另一名村民用工业酒精勾兑的酒后出现呕吐、视力受损等症状。据县政府通报，5人死亡，14人送医治疗。",
+      "handling": {
+        "result": null,
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Five die at Chinese wedding after drinking wine containing industrial alcohol",
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/society/article/3037881/5-die-chinese-wedding-after-drinking-home-made-wine-containing",
+          "publishedDate": "2019-11",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "勐海县人民政府",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2019-11",
+          "type": "occurrence",
+          "description": "婚宴宾客饮用工业酒精勾兑酒后中毒",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2019-11",
+          "type": "official_response",
+          "description": "县政府通报5人死亡、14人送医",
+          "sources": [
+            0
+          ]
+        }
+      ]
     }
   ]
 }

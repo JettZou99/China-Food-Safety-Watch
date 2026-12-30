@@ -173,6 +173,51 @@
         "CFSW-2023-0001"
       ],
       "lastUpdated": "2026-12-25"
+    },
+    {
+      "id": "CFSW-2023-0003",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "安徽企业假冒泰国香米添加香精事件",
+      "date": "2023-03",
+      "firstReportedDate": "2023-03-15",
+      "location": {
+        "province": "安徽省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": null
+      },
+      "category": "grain",
+      "eventTypes": [
+        "counterfeit",
+        "additive_misuse",
+        "false_labeling"
+      ],
+      "verificationStatus": "media_reported",
+      "handlingStatus": "unknown",
+      "summary": "2023年3月15日央视“3·15”晚会曝光，安徽一家大米企业将本地大米冒充泰国进口香米销售，并添加香精制造香味，所用香精来自无生产资质的企业。",
+      "handling": {
+        "result": null,
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "Five Mega Scandals From China's Annual Consumer Rights Festival",
+          "publisher": "The World of Chinese",
+          "url": "https://www.theworldofchinese.com/2023/03/five-mega-scandals-from-chinas-annual-consumer-rights-festival/",
+          "publishedDate": "2023-03-17",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": null,
+          "note": null
+        }
+      ],
+      "timeline": []
     }
   ]
 }

@@ -143,7 +143,7 @@ const categoryOption = computed<EChartsCoreOption>(() => {
       <div>
         <h1>中国食品安全事件地图</h1>
         <p>
-          以地图方式记录近 20 年来公开报道的食品安全事件，追踪媒体报道、官方调查、行政处理与整改进展。数据全部公开在 GitHub，由社区共同维护与核验。
+          以地图方式记录 2000 年以来公开报道的食品安全事件，追踪媒体报道、官方调查、行政处理与整改进展。数据全部公开在 GitHub，由社区共同维护与核验。
         </p>
       </div>
       <div class="hero-actions">

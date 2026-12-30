@@ -1,5 +1,125 @@
 {
   "schemaVersion": 1,
   "year": 2015,
-  "events": []
+  "events": [
+    {
+      "id": "CFSW-2015-0001",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "湖南等地查获走私冻肉案",
+      "date": "2015-06",
+      "firstReportedDate": "2015-06",
+      "location": {
+        "province": "湖南省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": "据报道湖南查获部分包括牛肉、鸡爪和鸭脖；同期全国开展打击走私冻肉行动"
+      },
+      "category": "meat",
+      "eventTypes": [
+        "smuggling",
+        "spoiled_expired"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "under_investigation",
+      "summary": "2015年6月，官方媒体报道，全国打击冻肉走私行动查获10万多吨走私冻肉，部分冻肉存放时间超过40年。湖南查获的部分冻肉在运输途中多次解冻后又重新冷冻，因为走私者为节省成本常用普通车辆而非冷藏车运输。行动共打击21个犯罪团伙，仅湖南就抓获20人。",
+      "handling": {
+        "result": "全国共打击21个犯罪团伙，湖南抓获20人。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China 'seizes 40-year-old meat in crackdown on smugglers'",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.com/news/world-asia-china-33254123",
+          "publishedDate": "2015-06-24",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "湖南省反走私部门（据官方媒体报道）",
+          "note": null
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2015-06",
+          "type": "investigation",
+          "description": "全国打击走私冻肉行动，湖南查获部分冻肉",
+          "sources": [
+            0
+          ]
+        },
+        {
+          "date": "2015-06-24",
+          "type": "official_response",
+          "description": "官方媒体公布查获情况",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "notDuplicateOf": [
+        "CFSW-2015-0002"
+      ]
+    },
+    {
+      "id": "CFSW-2015-0002",
+      "severity": "unknown",
+      "lastUpdated": "2026-12-25",
+      "title": "陕西乳企婴幼儿配方奶粉硝酸盐超标召回事件",
+      "date": "2015-06",
+      "firstReportedDate": "2015-06-24",
+      "location": {
+        "province": "陕西省",
+        "city": null,
+        "district": null,
+        "longitude": null,
+        "latitude": null,
+        "coordinateSystem": null,
+        "precision": "province",
+        "note": null
+      },
+      "category": "infant_food",
+      "eventTypes": [
+        "other"
+      ],
+      "verificationStatus": "officially_confirmed",
+      "handlingStatus": "rectifying",
+      "summary": "2015年6月，国家食品药品监督管理部门在抽检中发现陕西三家乳企生产的部分婴幼儿配方乳粉硝酸盐超标，判定为不合格产品，并要求企业召回。",
+      "handling": {
+        "result": "三家企业被要求召回不合格产品。",
+        "rectification": null
+      },
+      "sources": [
+        {
+          "type": "news",
+          "title": "China 'seizes 40-year-old meat in crackdown on smugglers'",
+          "publisher": "BBC News",
+          "url": "https://www.bbc.com/news/world-asia-china-33254123",
+          "publishedDate": "2015-06-24",
+          "accessedDate": "2026-12-25",
+          "archiveUrl": null,
+          "officialIssuer": "国家食品药品监督管理总局（据官方媒体报道）",
+          "note": "该报道后半部分涉及此次召回"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2015-06-24",
+          "type": "official_response",
+          "description": "食品药品监管部门要求三家乳企召回不合格婴幼儿配方乳粉",
+          "sources": [
+            0
+          ]
+        }
+      ],
+      "notDuplicateOf": [
+        "CFSW-2015-0001"
+      ]
+    }
+  ]
 }
